@@ -1,5 +1,7 @@
 # Code sprint 2023-11-27
 
+2023-11-17 from 11:00 to 17:00 (Berlin time)
+
 [Kanban board](https://github.com/orgs/FriendsOfTYPO3/projects/2/views/1)
 
 ## Sprint goals
