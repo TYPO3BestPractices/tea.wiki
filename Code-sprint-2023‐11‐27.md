@@ -3,6 +3,7 @@
 2023-11-17 from 11:00 to 17:00 (Berlin time)
 
 [Team Channel on typo3.slack.com](https://app.slack.com/client/T024TUMLZ/CSQ8T0VS5)  
+[Milestone for Sprint](https://github.com/FriendsOfTYPO3/tea/milestone/11)  
 [Kanban board](https://github.com/orgs/FriendsOfTYPO3/projects/2/views/1)
 
 11:00 kick-off huddle (Berlin time) agenda:
