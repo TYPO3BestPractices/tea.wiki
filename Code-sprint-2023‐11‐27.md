@@ -35,7 +35,7 @@ Also check out our general team rules at: https://typo3.org/community/teams/best
 ### Overall goals
 * have a good time
 * learn new things
-* find out if you'd like to join the BP team
+* find out if you'd like to join the Best Practices team
 * contribute towards the technical goals
 
 ### Technical goals
