@@ -56,4 +56,5 @@ Also check out our general team rules at: https://typo3.org/community/teams/best
 - @Starkmann
 
 ### First-time contributors
+- @frschep
 - @kanow
