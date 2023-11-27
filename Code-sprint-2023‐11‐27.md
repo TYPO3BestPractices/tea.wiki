@@ -30,15 +30,15 @@ Also check out our general team rules at: https://typo3.org/community/teams/best
 
 ## Sprint goals
 
+### Overall goals
+* have a good time
+* learn new things
+* find out if you'd like to join the BP team
+* contribute towards the technical goals
+
 ### Technical goals
 1. fix all bugs
 2. cleanup
 3. make the extension conform to the best practices
 4. set up functional tests for requests
 5. implement changes related to docs
-
-### Overall goals
-* have a good time
-* learn new things
-* find out if you'd like to join the BP team
-* contribute towards the technical goals
