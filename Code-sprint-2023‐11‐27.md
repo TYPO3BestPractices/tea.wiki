@@ -25,6 +25,7 @@
 * There are no stupid questions.
 * We go out of our way to treat each other well.
 * We all do our best to help each other.
+* Ping others via chat if you have questions. That way we can focus on our work and listen to music or whatever helps each of us.
 
 Also check out our general team rules at: https://typo3.org/community/teams/best-practices#c13052
 
