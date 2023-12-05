@@ -13,7 +13,11 @@
 
 16:30 finishing huddle (UTC) agenda:
 
-1. Create photo (screenshot of huddle) from all participants. Participants can leave the huddle or turn off camera if they prefer not to be on the photo as real human but with their avatar or not at all).
+1. Party, e.g. number of commits and tasks done today.
+2. Create photo (screenshot of huddle) from all participants. Participants can leave the huddle or turn off camera if they prefer not to be on the photo as real human but with their avatar or not at all).
+3. Everyone: What can you part on, which overall goal did you reach, suggestions for next time?
+4. Mention upcoming sprint date and focus (if decided yet).
+5. Mention next team call on Slack.
 
 ## Prepare for sprint
 
