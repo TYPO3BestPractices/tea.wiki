@@ -1,4 +1,4 @@
-2023-05-07 from 9am to 3pm UTC
+2024-05-07 from 9am to 3pm UTC
 
 [Team Channel on typo3.slack.com](https://app.slack.com/client/T024TUMLZ/CSQ8T0VS5)  
 [Kanban board](https://github.com/orgs/FriendsOfTYPO3/projects/2/views/1)
