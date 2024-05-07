@@ -19,6 +19,7 @@
 4. Is anyone willing to write a news for typo3.org?
 5. Mention upcoming sprint date and focus (if decided yet).
 6. Mention next team call on Slack.
+7. Archive the Done column.
 
 ## Prepare for sprint
 
