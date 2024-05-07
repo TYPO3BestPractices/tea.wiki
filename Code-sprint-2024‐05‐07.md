@@ -61,9 +61,12 @@ Also check out our general team rules at: https://typo3.org/community/teams/best
 - @lukaszuznanski
 - @oliverklee
 - @DanielSiepmann
+- @kanow
+- @sbuerk
 
 ### First-time contributors
-
+- @deltanart
+- @wegewerk-mdt
 
 ### Learnings
 
