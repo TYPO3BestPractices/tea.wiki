@@ -70,5 +70,8 @@ Also check out our general team rules at: https://typo3.org/community/teams/best
 
 ## Learnings
 
-- Participants are not able to change Status of their own issues (moving them on the board). Probably because boards and status are on Organizational level. Maybe there is a workaround?
-- Better prepare description (content) of issues for participants.
+- Participants are not able to change Status of their own issues (moving them on the board). Probably because boards and status are on Organizational level. Maybe there is a workaround? (Daniel)
+- Better prepare description (content) of issues for participants. (Daniel)
+- Focus on Berlin times the next time as most participants are from Europe and got confused by UTC times. (Oli)
+- Provide Mentors for first-time contributors to get up and running, e.g. installation, running tests, rendering docs, etc. (Oli)
+- Define next sprint upfront in order to communicate the date at end of current sprint. (Daniel)
