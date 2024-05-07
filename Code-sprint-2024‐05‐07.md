@@ -68,3 +68,4 @@ Also check out our general team rules at: https://typo3.org/community/teams/best
 ### Learnings
 
 - Participants are not able to change Status of their own issues (moving them on the board). Probably because boards and status are on Organizational level. Maybe there is a workaround?
+- Better prepare description (content) of issues for participants.
