@@ -3,7 +3,7 @@
 [Team Channel on typo3.slack.com](https://app.slack.com/client/T024TUMLZ/CSQ8T0VS5)  
 [Kanban board](https://github.com/orgs/FriendsOfTYPO3/projects/2/views/1)
 
-9am kick-off huddle (UTC) agenda:
+11am kick-off huddle (MESZ) agenda:
 1. welcome!
 2. times: 9am – 3pm
 3. introduction round
@@ -11,7 +11,7 @@
 5. sprint rules
 6. explain board, huddle
 
-2:30 finishing huddle (UTC) agenda:
+14:30 finishing huddle (MESZ) agenda:
 
 1. Party, e.g. number of commits and tasks done today.  
    `git fetch; git log --format=format:"%h %an %s" f8ff931..origin/main`  
