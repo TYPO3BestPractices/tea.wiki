@@ -1,4 +1,4 @@
-2024-09-17 from 11am to 7pm MESZ
+2024-09-17 from 11am to 5pm MESZ
 
 [Team Channel on typo3.slack.com](https://app.slack.com/client/T024TUMLZ/CSQ8T0VS5)  
 [Kanban board](https://github.com/orgs/FriendsOfTYPO3/projects/2/views/1)
