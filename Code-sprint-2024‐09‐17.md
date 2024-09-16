@@ -5,7 +5,7 @@
 
 11am kick-off huddle (MESZ) agenda:
 1. welcome!
-2. times: 9am – 3pm
+2. times: 11am – 5pm (Berlin time)
 3. introduction round
 4. explain sprint goals
 5. sprint rules
