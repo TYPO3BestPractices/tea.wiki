@@ -6,10 +6,12 @@
 11:00 (Berlin time) kick-off Huddle agenda:
 1. welcome!
 2. times: 11:00 – 15:00 (Berlin time)
-3. introduction round
+3. introduction round, and how am I feeling?
 4. explain sprint goals
 5. sprint rules and roles
 6. explain board, huddle
+7. What do I need that the sprint will be awesome for me?
+8. Who would be willing to write a (short) report for news.typo3.org?
 
 14:30 finishing huddle (MESZ) agenda:
 
