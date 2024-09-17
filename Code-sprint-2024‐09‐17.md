@@ -19,7 +19,7 @@
    `git fetch; git log --format=format:"%h %an %s" f8ff931..origin/main`  
    https://github.com/FriendsOfTYPO3/tea/commits/main?since=2024-09-17&until=2024-09-17
 2. Create photo (screenshot of huddle) from all participants. Participants can leave the huddle or turn off camera if they prefer not to be on the photo as real human but with their avatar or not at all).
-3. Everyone: What can you part on, which overall goal did you reach, suggestions for next time?
+3. Everyone: What do you have to celebrate, which overall goals did you reach, suggestions for next time?
 4. Is anyone willing to write a news for typo3.org?
 5. Mention upcoming sprint date and focus (if decided yet).
 6. Mention next team call on Slack.
