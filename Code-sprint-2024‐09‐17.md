@@ -24,6 +24,7 @@
 5. Mention upcoming sprint date and focus (if decided yet).
 6. Mention next team call on Slack.
 7. Archive the Done column.
+8. Checkout: How am I feeling?
 
 ## Prepare for sprint
 
