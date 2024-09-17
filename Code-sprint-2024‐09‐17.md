@@ -13,7 +13,7 @@
 7. What do I need that the sprint will be awesome for me?
 8. Who would be willing to write a (short) report for news.typo3.org?
 
-14:30 finishing huddle (MESZ) agenda:
+14:45 finishing huddle (MESZ) agenda:
 
 1. Party, e.g. number of commits and tasks done today.  
    `git fetch; git log --format=format:"%h %an %s" f8ff931..origin/main`  
