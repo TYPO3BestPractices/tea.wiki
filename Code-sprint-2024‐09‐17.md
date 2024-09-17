@@ -1,14 +1,14 @@
-2024-09-17 from 11am to 5pm MESZ
+2024-09-17 from 11:00 to 15:00 (Berlin time)
 
 [Team Channel on typo3.slack.com](https://app.slack.com/client/T024TUMLZ/CSQ8T0VS5)  
 [Kanban board](https://github.com/orgs/FriendsOfTYPO3/projects/2/views/1)
 
-11am kick-off huddle (MESZ) agenda:
+11:00 (Berlin time) kick-off Huddle agenda:
 1. welcome!
-2. times: 11am – 5pm (Berlin time)
+2. times: 11:00 – 15:00 (Berlin time)
 3. introduction round
 4. explain sprint goals
-5. sprint rules
+5. sprint rules and roles
 6. explain board, huddle
 
 14:30 finishing huddle (MESZ) agenda:
