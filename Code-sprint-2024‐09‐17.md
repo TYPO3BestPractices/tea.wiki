@@ -26,6 +26,9 @@
 7. Archive the Done column.
 8. Checkout: How am I feeling?
 
+Feedback:
+- consistently use Berlin time and 24-hour time format (as UTC tends to confuse people)
+
 ## Prepare for sprint
 
 1. Check out our https://github.com/FriendsOfTYPO3/tea/blob/main/CONTRIBUTING.md
