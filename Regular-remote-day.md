@@ -63,14 +63,13 @@ Also check out our general team rules at: https://typo3.org/community/teams/best
 ## Attendees and contributors
 
 ### Attendees
-- @lukaszuznanski
 - @oliverklee
 - @DanielSiepmann
-- @linxpinx
-- …
+- @Starkmann
+- @kanow
 
 ### First-time contributors
-- …
+- None
 
 ## Learnings
 
