@@ -12,6 +12,7 @@
 6. explain board, huddle
 7. What do I need that the sprint will be awesome for me?
 8. Who would be willing to write a (short) report for news.typo3.org?
+9. Create photo (screenshot of huddle) from all participants. Participants can leave the huddle or turn off camera if they prefer not to be on the photo as real human but with their avatar or not at all).
 
 16:45 finishing huddle (MESZ) agenda:
 
@@ -71,5 +72,4 @@ Also check out our general team rules at: https://typo3.org/community/teams/best
 
 ## Learnings
 
-- Create photo right at the beginning, when all participants are available.  
-  One still can create a photo in the end and choose the better picture.
+- …
