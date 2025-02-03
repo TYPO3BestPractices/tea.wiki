@@ -3,7 +3,7 @@
 Note: The first remote sprint event is scheduled for January 14, 2025 as a one-off event before the recurring monthly dates begin.
 
 [Team Channel on typo3.slack.com](https://app.slack.com/client/T024TUMLZ/CSQ8T0VS5)  
-[Kanban board](https://github.com/orgs/FriendsOfTYPO3/projects/2/views/1)
+[Kanban board](https://github.com/orgs/TYPO3BestPractices/projects/2/views/1)
 
 11:00 (Berlin time) kick-off Huddle agenda:
 1. welcome!
@@ -19,7 +19,7 @@ Note: The first remote sprint event is scheduled for January 14, 2025 as a one-o
 
 1. Party, e.g. number of commits and tasks done today.  
    `git fetch; git log --format=format:"%h %an %s" f8ff931..origin/main`  
-   https://github.com/FriendsOfTYPO3/tea/commits/main?since=2024-09-17&until=2024-09-17
+   https://github.com/FriendsOfTYPO3/tea/commits/main?since=2025-02-02&until=2025-02-04
 2. Create photo (screenshot of huddle) from all participants. Participants can leave the huddle or turn off camera if they prefer not to be on the photo as real human but with their avatar or not at all).
 3. Everyone: What do you have to celebrate, which overall goals did you reach, suggestions for next time?
 4. Is anyone willing to write a news for typo3.org?
@@ -33,8 +33,8 @@ Feedback:
 
 ## Prepare for sprint
 
-1. Check out our https://github.com/FriendsOfTYPO3/tea/blob/main/CONTRIBUTING.md
-2. Please install ext:tea https://github.com/FriendsOfTYPO3/tea/  
+1. Check out our https://github.com/TYPO3BestPractices/tea/blob/main/CONTRIBUTING.md
+2. Please install ext:tea https://github.com/TYPO3BestPractices/tea/  
    You can use the introduction package as a TYPO3 base, or use https://github.com/oliverklee/TYPO3-testing-distribution.  
    Feel free to use ddev for local development: https://ddev.readthedocs.io/en/stable/
 3. Ensure the extension is working.
