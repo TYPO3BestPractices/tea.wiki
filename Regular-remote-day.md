@@ -73,4 +73,5 @@ Also check out our general team rules at: https://typo3.org/community/teams/best
 
 ## Learnings
 
-- …
+- Create photo right at the beginning, when all participants are available.  
+  One still can create a photo in the end and choose the better picture.
