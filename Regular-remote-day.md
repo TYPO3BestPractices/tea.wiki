@@ -13,6 +13,7 @@
 7. What do I need that the sprint will be awesome for me?
 8. Who would be willing to write a (short) report for news.typo3.org?
 9. Create photo (screenshot of huddle) from all participants. Participants can leave the huddle or turn off camera if they prefer not to be on the photo as real human but with their avatar or not at all).
+10. Notify channel that we will skip todays team call, if there would be one.
 
 16:45 finishing huddle (MESZ) agenda:
 
