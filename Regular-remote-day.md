@@ -6,7 +6,7 @@
 11:00 (Berlin time) kick-off Huddle agenda:
 1. welcome!
 2. times: 11:00 – 17:00 (Berlin time)
-3. introduction round, and how am I feeling?
+3. introduction round, and checkin: How am I feeling?
 4. explain sprint goals
 5. sprint rules and roles
 6. explain board, huddle
