@@ -60,9 +60,9 @@ Also check out our general team rules at: https://typo3.org/community/teams/best
 ### Technical goals
 
 - [x] finish moving the tool configuration to `Build/`
-- [ ] fix GitLab CI: Eike & Daniel
-- [ ] upgrade PHPUnit: Bernd
-- [ ] upgrade the TYPO3 testing framework: Bernd
+- [ ] fix GitLab CI: Eike & Daniel (https://github.com/TYPO3BestPractices/tea/issues/1354)
+- [ ] upgrade PHPUnit: Bernd (https://github.com/TYPO3BestPractices/tea/issues/1574)
+- [ ] upgrade the TYPO3 testing framework: Bernd (https://github.com/TYPO3BestPractices/tea/issues/1575)
 - [ ] add support for V13: Eike
 - [ ] move some settings from TypoScript setup to FlexForms: Oli
 - [ ] switch CI to `runTests.sh`
