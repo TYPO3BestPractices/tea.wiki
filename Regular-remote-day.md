@@ -59,12 +59,12 @@ Also check out our general team rules at: https://typo3.org/community/teams/best
 
 ### Technical goals
 
-- add support for V13
-- move some settings from TypoScript setup to FlexForms
-- upgrade the TYPO3 testing framework
-- finish moving the tool configuration to `Build/`
-- switch CI to `runTests.sh`
-- upgrade PHPUnit
+- [x] finish moving the tool configuration to `Build/`
+- [ ] upgrade PHPUnit
+- [ ] upgrade the TYPO3 testing framework
+- [ ] add support for V13
+- [ ] move some settings from TypoScript setup to FlexForms
+- [ ] switch CI to `runTests.sh`
 
 ## Attendees and contributors
 
