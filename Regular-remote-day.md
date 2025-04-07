@@ -62,8 +62,8 @@ Also check out our general team rules at: https://typo3.org/community/teams/best
 - [x] finish moving the tool configuration to `Build/`
 - [x] fix GitLab CI: Eike & Daniel (https://github.com/TYPO3BestPractices/tea/issues/1354)
 - [x] upgrade PHPUnit: Bernd, Oli (https://github.com/TYPO3BestPractices/tea/issues/1574)
-- [ ] upgrade the TYPO3 testing framework: Bernd (https://github.com/TYPO3BestPractices/tea/issues/1575)
-- [ ] add support for V13: Eike
+- [ ] upgrade the TYPO3 testing framework: Daniel (https://github.com/TYPO3BestPractices/tea/issues/1575)
+- [ ] add support for V13: Eike (https://github.com/TYPO3BestPractices/tea/issues/1641)
 - [ ] move some settings from TypoScript setup to FlexForms: Oli
 - [ ] switch CI to `runTests.sh`
 
