@@ -60,6 +60,7 @@ Also check out our general team rules at: https://typo3.org/community/teams/best
 ### Technical goals
 
 - [x] finish moving the tool configuration to `Build/`
+- [ ] fix GitLab CI
 - [ ] upgrade PHPUnit
 - [ ] upgrade the TYPO3 testing framework
 - [ ] add support for V13
