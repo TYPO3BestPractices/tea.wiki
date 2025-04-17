@@ -5,12 +5,13 @@
 
 ## Next remote day: 2025-05-05 11:00
 
-Attendees so far:
+Planned attendees so far:
 
-- Oli
-- Karsten
 - Bernd (possibly only for part of the day)
 - Eike (probably)
+- Felix
+- Karsten
+- Oli
 
 11:00 (Berlin time) kick-off Huddle agenda:
 1. welcome!
