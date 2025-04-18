@@ -7,7 +7,7 @@
 
 Planned attendees so far:
 
-- Bernd (possibly only for part of the day)
+- Bernd
 - Eike (probably)
 - Felix
 - Karsten
