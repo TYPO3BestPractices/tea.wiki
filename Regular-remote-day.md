@@ -77,7 +77,7 @@ Also check out our general team rules at: https://typo3.org/community/teams/best
 - [ ] switch CI to `runTests.sh`: Karsten
 - [ ] convert the controller tests to functional tests: Felix
   - https://github.com/TYPO3BestPractices/tea/issues/1569
-  - https://github.com/TYPO3BestPractices/tea/issues/1569
+  - https://github.com/TYPO3BestPractices/tea/pull/1650
 - [ ] `runTest.sh` cleanup: Oli
   - https://github.com/TYPO3BestPractices/tea/labels/runTests.sh
 - [ ] errors with coverage for functional tests
