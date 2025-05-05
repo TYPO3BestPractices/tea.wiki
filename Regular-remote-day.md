@@ -69,7 +69,7 @@ Also check out our general team rules at: https://typo3.org/community/teams/best
   * add support for V13
   * convert the controller tests to functional tests
   * switch CI to `runTests.sh`
-  * `runTest.sh` cleanup and features
+  * `runTest.sh` cleanup
 
 
 ### Technical goals
