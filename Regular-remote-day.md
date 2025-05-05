@@ -66,21 +66,25 @@ Also check out our general team rules at: https://typo3.org/community/teams/best
 * learn new things
 * find out if you'd like to join the Best Practices team
 * contribute towards the technical goals
-  * add support for V13 (Bernd)
-  * convert the controller tests to functional tests (Felix)
-  * switch CI to `runTests.sh` (Karsten)
-  * `runTest.sh` cleanup (Oli)
-  * errors with coverage for functionals
 
 ### Technical goals
 
-- [x] finish moving the tool configuration to `Build/`
-- [x] fix GitLab CI: Eike & Daniel (https://github.com/TYPO3BestPractices/tea/issues/1354)
-- [x] upgrade PHPUnit: Bernd, Oli (https://github.com/TYPO3BestPractices/tea/issues/1574)
-- [x] upgrade the TYPO3 testing framework: Daniel (https://github.com/TYPO3BestPractices/tea/issues/1575)
-- [ ] add support for V13: Eike (https://github.com/TYPO3BestPractices/tea/issues/1641)
-- [ ] move some settings from TypoScript setup to FlexForms: Oli (https://github.com/TYPO3BestPractices/tea/issues/1570)
-- [ ] switch CI to `runTests.sh`
+- [ ] add support for V13: Bernd
+  - https://github.com/TYPO3BestPractices/tea/issues/1641
+  - https://github.com/TYPO3BestPractices/tea/pull/1652
+- [ ] move some settings from TypoScript setup to FlexForms: Oli
+  - https://github.com/TYPO3BestPractices/tea/issues/1570
+- [ ] switch CI to `runTests.sh`: Karsten
+- [ ] convert the controller tests to functional tests: Felix
+  - https://github.com/TYPO3BestPractices/tea/issues/1569
+  - https://github.com/TYPO3BestPractices/tea/issues/1569
+- [ ] `runTest.sh` cleanup: Oli
+  - https://github.com/TYPO3BestPractices/tea/labels/runTests.sh
+- [ ] errors with coverage for functional tests
+  - https://github.com/TYPO3BestPractices/tea/issues/1664
+  - https://github.com/TYPO3BestPractices/tea/issues/1665
+  - https://github.com/TYPO3BestPractices/tea/issues/1666
+
 
 ## Attendees and contributors
 
