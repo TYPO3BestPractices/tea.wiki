@@ -66,11 +66,11 @@ Also check out our general team rules at: https://typo3.org/community/teams/best
 * learn new things
 * find out if you'd like to join the Best Practices team
 * contribute towards the technical goals
-  * add support for V13
-  * convert the controller tests to functional tests
-  * switch CI to `runTests.sh`
-  * `runTest.sh` cleanup
-
+  * add support for V13 (Bernd)
+  * convert the controller tests to functional tests (Felix)
+  * switch CI to `runTests.sh` (Karsten)
+  * `runTest.sh` cleanup (Oli)
+  * errors with coverage for functionals
 
 ### Technical goals
 
