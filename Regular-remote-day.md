@@ -3,15 +3,13 @@
 [Team Channel on typo3.slack.com](https://app.slack.com/client/T024TUMLZ/CSQ8T0VS5)  
 [Kanban board](https://github.com/orgs/TYPO3BestPractices/projects/2/views/1)
 
-## Next remote day: 2025-05-05 11:00
+## Next remote day: 2025-06-02 11:00
 
 Planned attendees so far:
 
-- Bernd (hopefully)
-- Eike (probably)
 - Felix
-- Karsten
 - Oli
+- Daniel
 
 11:00 (Berlin time) kick-off Huddle agenda:
 1. welcome!
@@ -29,7 +27,7 @@ Planned attendees so far:
 
 1. Party, e.g. number of commits and tasks done today.  
    `git fetch; git log --format=format:"%h %an %s" b320327..origin/main`  
-   https://github.com/TYPO3BestPractices/tea/commits/main?since=2025-04-07&until=2025-04-07
+   https://github.com/TYPO3BestPractices/tea/commits/main?since=2025-06-01&until=2025-06-02
 2. Create photo (screenshot of huddle) from all participants. Participants can leave the huddle or turn off camera if they prefer not to be on the photo as real human but with their avatar or not at all).
 3. Everyone: What do you have to celebrate, which overall goals did you reach, suggestions for next time?
 4. Is anyone willing to write a news for typo3.org?
@@ -69,30 +67,23 @@ Also check out our general team rules at: https://typo3.org/community/teams/best
 
 ### Technical goals
 
-- [ ] add support for V13: Bernd
-  - https://github.com/TYPO3BestPractices/tea/issues/1641
-  - https://github.com/TYPO3BestPractices/tea/pull/1652
-- [ ] move some settings from TypoScript setup to FlexForms: Oli
-  - https://github.com/TYPO3BestPractices/tea/issues/1570
-- [ ] switch CI to `runTests.sh`: Karsten
-- [ ] convert the controller tests to functional tests: Felix
+- [ ] convert the controller tests to functional tests: (Last time: Felix)
   - https://github.com/TYPO3BestPractices/tea/issues/1569
   - https://github.com/TYPO3BestPractices/tea/pull/1650
+- [ ] add support for V13: (Last time: Bernd)
+  - https://github.com/TYPO3BestPractices/tea/issues/1641
+  - https://github.com/TYPO3BestPractices/tea/pull/1652
+- [ ] move some settings from TypoScript setup to FlexForms: (last time: Oli)
+  - https://github.com/TYPO3BestPractices/tea/issues/1570
+- [ ] switch CI to `runTests.sh`: 
 - [ ] `runTest.sh` cleanup: Oli
   - https://github.com/TYPO3BestPractices/tea/labels/runTests.sh
-- [ ] errors with coverage for functional tests
-  - https://github.com/TYPO3BestPractices/tea/issues/1664
-  - https://github.com/TYPO3BestPractices/tea/issues/1665
-  - https://github.com/TYPO3BestPractices/tea/issues/1666
-
 
 ## Attendees and contributors
 
 ### Attendees
 - @oliverklee
 - @DanielSiepmann
-- @Starkmann
-- @linxpinx
 
 ### First-time contributors
 - None
