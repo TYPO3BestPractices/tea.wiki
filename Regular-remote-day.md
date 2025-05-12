@@ -75,9 +75,12 @@ Also check out our general team rules at: https://typo3.org/community/teams/best
   - https://github.com/TYPO3BestPractices/tea/pull/1652
 - [ ] move some settings from TypoScript setup to FlexForms: (last time: Oli)
   - https://github.com/TYPO3BestPractices/tea/issues/1570
+- [ ] improve the documentation:
+  - https://github.com/TYPO3BestPractices/tea/labels/documentation
 - [ ] switch CI to `runTests.sh`: 
+  - https://github.com/TYPO3BestPractices/tea/issues/982
 - [ ] `runTest.sh` cleanup: Oli
-  - https://github.com/TYPO3BestPractices/tea/labels/runTests.sh
+  - https://github.com/TYPO3BestPractices/tea/issues?q=is%3Aissue%20state%3Aopen%20label%3ArunTests.sh
 
 ## Attendees and contributors
 
