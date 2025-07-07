@@ -7,7 +7,7 @@
 
 Planned attendees so far:
 
-- Felix
+- Karsten
 - Oli
 - Bernd
 - Daniel
