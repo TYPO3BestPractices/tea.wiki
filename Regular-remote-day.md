@@ -31,9 +31,10 @@ Planned attendees so far:
    https://github.com/TYPO3BestPractices/tea/commits/main?since=2025-07-06&until=2025-07-07
 2. Everyone: What do you have to celebrate, which overall goals did you reach, suggestions for next time?
 3. Mention upcoming sprint date and focus (if decided yet).
-4. Mention next team call on Slack.
-5. Archive the Done column.
-6. Checkout: How am I feeling?
+4. Who will attend our next sprint?
+5. Mention next team call on Slack.
+6. Archive the Done column.
+7. Checkout: How am I feeling?
 
 Feedback:
 - consistently use Berlin time and 24-hour time format (as UTC tends to confuse people)
