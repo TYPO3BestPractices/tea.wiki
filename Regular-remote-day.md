@@ -68,7 +68,7 @@ Also check out our general team rules at: https://typo3.org/community/teams/best
 
 ### Technical goals
 
-- [ ] Fix composer-unused (or disable it): Oli
+- [x] Fix composer-unused (or disable it): Oli
 - [ ] convert the controller tests to functional tests: Daniel
   - https://github.com/TYPO3BestPractices/tea/issues/1569
   - https://github.com/TYPO3BestPractices/tea/pull/1650
