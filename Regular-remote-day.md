@@ -9,6 +9,7 @@ Planned attendees so far:
 
 - Felix
 - Oli
+- Bernd
 - Daniel
 
 11:00 (Berlin time) kick-off Huddle agenda:
