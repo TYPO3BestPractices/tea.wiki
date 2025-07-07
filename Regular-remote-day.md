@@ -27,15 +27,13 @@ Planned attendees so far:
 16:45 finishing huddle (MESZ) agenda:
 
 1. Party, e.g. number of commits and tasks done today.  
-   `git fetch; git log --format=format:"%h %an %s" 718d45b..origin/main`  
-   https://github.com/TYPO3BestPractices/tea/commits/main?since=2025-07-06&until=2025-07-07
-2. Create photo (screenshot of huddle) from all participants. Participants can leave the huddle or turn off camera if they prefer not to be on the photo as real human but with their avatar or not at all).
-3. Everyone: What do you have to celebrate, which overall goals did you reach, suggestions for next time?
-4. Is anyone willing to write a news for typo3.org?
-5. Mention upcoming sprint date and focus (if decided yet).
-6. Mention next team call on Slack.
-7. Archive the Done column.
-8. Checkout: How am I feeling?
+   `git fetch; git log --format=format:"%h %an %s" b320327..origin/main`  
+   https://github.com/TYPO3BestPractices/tea/commits/main?since=2025-06-01&until=2025-06-02
+2. Everyone: What do you have to celebrate, which overall goals did you reach, suggestions for next time?
+3. Mention upcoming sprint date and focus (if decided yet).
+4. Mention next team call on Slack.
+5. Archive the Done column.
+6. Checkout: How am I feeling?
 
 Feedback:
 - consistently use Berlin time and 24-hour time format (as UTC tends to confuse people)
