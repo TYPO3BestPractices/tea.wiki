@@ -16,7 +16,7 @@ Planned attendees so far:
 1. welcome!
 2. times: 11:00 – 17:00 (Berlin time)
 3. introduction round, and checkin: How am I feeling?
-4. explain sprint goals
+4. explain sprint goals, and who will work on what today?
 5. sprint rules and roles
 6. explain board, huddle
 7. What do I need that the sprint will be awesome for me?
@@ -68,17 +68,18 @@ Also check out our general team rules at: https://typo3.org/community/teams/best
 
 ### Technical goals
 
-- [ ] convert the controller tests to functional tests: (Last time: Felix)
+- [ ] Fix composer-unused (or disable it): Oli
+- [ ] convert the controller tests to functional tests: Daniel
   - https://github.com/TYPO3BestPractices/tea/issues/1569
   - https://github.com/TYPO3BestPractices/tea/pull/1650
-- [ ] add support for V13: (Last time: Bernd)
+- [ ] add support for V13: Bernd
   - https://github.com/TYPO3BestPractices/tea/issues/1641
   - https://github.com/TYPO3BestPractices/tea/pull/1652
-- [ ] move some settings from TypoScript setup to FlexForms: (last time: Oli)
+- [ ] move some settings from TypoScript setup to FlexForms: Oli
   - https://github.com/TYPO3BestPractices/tea/issues/1570
-- [ ] improve the documentation:
+- [ ] improve the documentation: Karsten
   - https://github.com/TYPO3BestPractices/tea/labels/documentation
-- [ ] switch CI to `runTests.sh`: 
+- [ ] switch CI to `runTests.sh`: Karsten 
   - https://github.com/TYPO3BestPractices/tea/issues/982
 - [ ] `runTest.sh` cleanup: Oli
   - https://github.com/TYPO3BestPractices/tea/issues?q=is%3Aissue%20state%3Aopen%20label%3ArunTests.sh
