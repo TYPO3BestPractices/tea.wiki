@@ -70,7 +70,7 @@ Also check out our general team rules at: https://typo3.org/community/teams/best
 - [x] convert the controller tests to functional tests: Daniel
   - https://github.com/TYPO3BestPractices/tea/issues/1569
   - https://github.com/TYPO3BestPractices/tea/pull/1650
-- [ ] Migrate configuration files from project root to `Build/` folder
+- [x] Migrate configuration files from project root to `Build/` folder
   - https://github.com/TYPO3BestPractices/tea/issues/1782
   - https://github.com/TYPO3BestPractices/tea/issues/1784
   - https://github.com/TYPO3BestPractices/tea/issues/1787
