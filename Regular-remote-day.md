@@ -70,6 +70,12 @@ Also check out our general team rules at: https://typo3.org/community/teams/best
 - [x] convert the controller tests to functional tests: Daniel
   - https://github.com/TYPO3BestPractices/tea/issues/1569
   - https://github.com/TYPO3BestPractices/tea/pull/1650
+- [ ] Migrate configuration files from project root to `Build/` folder
+  - https://github.com/TYPO3BestPractices/tea/issues/1784
+  - https://github.com/TYPO3BestPractices/tea/issues/1782
+  - https://github.com/TYPO3BestPractices/tea/issues/1788
+  - https://github.com/TYPO3BestPractices/tea/pull/1790
+  - https://github.com/TYPO3BestPractices/tea/pull/1789
 - [ ] add support for V13: Bernd
   - https://github.com/TYPO3BestPractices/tea/issues/1641
   - https://github.com/TYPO3BestPractices/tea/pull/1652
