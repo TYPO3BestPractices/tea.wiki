@@ -27,8 +27,8 @@ Planned attendees so far:
 16:45 finishing huddle (MESZ) agenda:
 
 1. Party, e.g. number of commits and tasks done today.  
-   `git fetch; git log --format=format:"%h %an %s" 718d45b..origin/main`  
-   https://github.com/TYPO3BestPractices/tea/commits/main?since=2025-07-06&until=2025-07-07
+   `git fetch; git log --format=format:"%h %an %s" c53f6bd..origin/main`  
+   https://github.com/TYPO3BestPractices/tea/commits/main?since=2025-08-31&until=2025-09-01
 2. Everyone: What do you have to celebrate, which overall goals did you reach, suggestions for next time?
 3. Mention upcoming sprint date and focus (if decided yet).
 4. Who will attend our next sprint?
