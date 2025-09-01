@@ -3,13 +3,12 @@
 [Team Channel on typo3.slack.com](https://app.slack.com/client/T024TUMLZ/CSQ8T0VS5)  
 [Kanban board](https://github.com/orgs/TYPO3BestPractices/projects/2/views/1)
 
-## Next remote day: 2025-08-04 11:00
+## Next remote day: 2025-09-01 11:00
 
 Planned attendees so far:
 
 - Oli
-- Bernd (possibly)
-- ~~Karsten~~
+- Daniel
 
 11:00 (Berlin time) kick-off Huddle agenda:
 1. welcome!
@@ -66,7 +65,6 @@ Also check out our general team rules at: https://typo3.org/community/teams/best
 
 ### Technical goals
 
-- [x] Fix composer-unused (or disable it): Oli
 - [ ] convert the controller tests to functional tests: Daniel
   - https://github.com/TYPO3BestPractices/tea/issues/1569
   - https://github.com/TYPO3BestPractices/tea/pull/1650
