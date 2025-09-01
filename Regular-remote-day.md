@@ -78,6 +78,7 @@ Also check out our general team rules at: https://typo3.org/community/teams/best
 - [ ] improve the documentation: Karsten
   - https://github.com/TYPO3BestPractices/tea/labels/documentation
 - [ ] `runTest.sh` cleanup: Eike
+  - https://github.com/TYPO3BestPractices/tea/pull/1689
   - https://github.com/TYPO3BestPractices/tea/issues?q=is%3Aissue%20state%3Aopen%20label%3ArunTests.sh
 
 ## Attendees and contributors
