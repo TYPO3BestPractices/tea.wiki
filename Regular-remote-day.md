@@ -14,6 +14,7 @@ Planned attendees so far:
 - …
 
 11:00 (Berlin time) kick-off Huddle agenda:
+0. Preparation: Archive done column from last time
 1. welcome!
 2. times: 11:00 – 17:00 (Berlin time)
 3. introduction round, and checkin: How am I feeling?
