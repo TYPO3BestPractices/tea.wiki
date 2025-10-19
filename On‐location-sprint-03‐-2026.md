@@ -1,3 +1,5 @@
+Meet the Best Practices Team, learn best practices for TYPO3 extension development, and contribute to the team's example extension!
+
 ## Date and time
 
 March 26-28, 2026
@@ -11,6 +13,20 @@ Bonn, Germany
 [ELAINE technologies GmbH](https://www.elaine.io/impressum/)
 Zanderstr. 7
 53177 Bonn
+
+## Registration
+
+Please contact Oliver Klee via email (oliver DOT klee AT typo3 DOT org) or TYPO3 Slack to register, including which days you'd like to attend.
+
+It will greatly help us plan if your register as early as possible. Thanks!
+
+So far, these developers have registered:
+
+| Person          | Days     |
+|-----------------|----------|
+| Bernd Sengupta  | all days |
+| Daniel Siepmann | all days |
+| Oliver Klee     | all days |
 
 ## Travel
 
