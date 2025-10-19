@@ -63,7 +63,7 @@ Please also note that reimbursement for hotel costs is [limited to 130€ per ni
 
 ## Infection prevention
 
-If you have a transmissible infection, please don't attende the sprint. (You'll be still able to get the costs for your hotel room and the train ticket reimbursed if you cannot cancel them). 
+If you have a transmissible infection, please don't attend the sprint. (You'll be still able to get the costs for your hotel room and the train ticket reimbursed if you cannot cancel them). 
 
 We'll provide enough Corona tests so that every attendee can test themselves every days.
 
