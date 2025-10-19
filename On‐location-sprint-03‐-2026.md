@@ -10,8 +10,8 @@ We'll start around 10:00 on the first day and end around 18:00 on the last day.
 
 Bonn, Germany
 
-[ELAINE technologies GmbH](https://www.elaine.io/impressum/)
-Zanderstr. 7
+[ELAINE technologies GmbH](https://www.elaine.io/impressum/)<br/>
+Zanderstr. 7<br/>
 53177 Bonn
 
 ## Registration
