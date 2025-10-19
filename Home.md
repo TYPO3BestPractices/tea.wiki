@@ -1,1 +1,2 @@
-Welcome to the tea wiki!
+- [monthly remote day](https://github.com/TYPO3BestPractices/tea/wiki/Regular-remote-day)
+- [on-location sprint in March 2026 in Bonn](https://github.com/TYPO3BestPractices/tea/wiki/On%E2%80%90location-sprint-03%E2%80%90-2026)
