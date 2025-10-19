@@ -47,4 +47,33 @@ The following hotels are nearby:
 - [Best Western Hotel Kaiserhof](https://www.bestwestern.de/hotels/Bonn-Bad-Godesberg/Best-Western-Hotel-Kaiserhof/hotel): a bit on the older and stuffy side
 - [Hotel zum Adler](https://www.bestwestern.de/hotels/Bonn-Bad-Godesberg/Best-Western-Hotel-Kaiserhof/hotel)
 
-Please also note that reimbursement for hotel costs is [limited to 130€ per night](https://typo3.org/project/association/funding-finances/reimbursement-regulations) (including breakfast).  
+Please also note that reimbursement for hotel costs is [limited to 130€ per night](https://typo3.org/project/association/funding-finances/reimbursement-regulations) (including breakfast).
+
+## Social activities
+
+- Thursday night: board gaming night
+- Friday: escape room
+
+## What to bring
+
+- your laptop
+- your favorite game for the board gaming night
+- a refillable water bottle (the tap water in Bonn is very good, and we won't provide any bottled water)
+- comfy shoes (if you prefer to now wear your street shoes all day long)
+
+## Infection prevention
+
+If you have a transmissible infection, please don't attende the sprint. (You'll be still able to get the costs for your hotel room and the train ticket reimbursed if you cannot cancel them). 
+
+We'll provide enough Corona tests so that every attendee can test themselves every days.
+
+Also, we'll have a small air filtering device on site.
+
+
+## Goals for the sprint
+
+- have a good time
+- learn more about best practices in TYPO3 development
+- contribute to the Tea example extension
+- technical goals:
+  - (still to be defined)
