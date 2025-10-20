@@ -27,6 +27,7 @@ So far, these developers have registered:
 | Bernd Sengupta  | all days |
 | Daniel Siepmann | all days |
 | Oliver Klee     | all days |
+| Eike Starkmann  | all days |
 
 ## Travel
 
