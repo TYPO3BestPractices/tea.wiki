@@ -62,7 +62,7 @@ Please also note that reimbursement for hotel costs is [limited to 130€ per ni
 - your laptop
 - your favorite game for the board gaming night
 - a refillable water bottle (the tap water in Bonn is very good, and we won't provide any bottled water)
-- comfy shoes (if you prefer to now wear your street shoes all day long)
+- comfy shoes (if you prefer to not wear your street shoes all day long)
 
 ## Infection prevention
 
