@@ -18,16 +18,18 @@ Zanderstr. 7<br/>
 
 Please contact Oliver Klee via email (oliver DOT klee AT typo3 DOT org) or TYPO3 Slack to register, including which days you'd like to attend.
 
+(Or, if you are a regular at the remote days and have the necessary permissions, you can edit this page and enter yourself.)
+
 It will greatly help us plan if your register as early as possible. Thanks!
 
 So far, these developers have registered:
 
-| Person          | Days     |
-|-----------------|----------|
-| Bernd Sengupta  | all days |
-| Daniel Siepmann | all days |
-| Oliver Klee     | all days |
-| Eike Starkmann  | all days |
+| Person          | Days     | Board gaming night (Thursday) | Escape room (Friday) |
+|-----------------|----------|-------------------------------|----------------------|
+| Bernd Sengupta  | all days | yes                           | yes                  |
+| Daniel Siepmann | all days | yes                           | yes                  |
+| Oliver Klee     | all days | yes                           | yes                  |
+| Eike Starkmann  | all days | yes                           | yes                  |
 
 ## Travel
 
