@@ -24,12 +24,13 @@ It will greatly help us plan if your register as early as possible. Thanks!
 
 So far, these developers have registered:
 
-| Person          | Days     | Board gaming night (Thursday) | Escape room (Friday) |
-|-----------------|----------|-------------------------------|----------------------|
-| Bernd Sengupta  | all days | yes                           | yes                  |
-| Daniel Siepmann | all days | yes                           | yes                  |
-| Oliver Klee     | all days | yes                           | yes                  |
-| Eike Starkmann  | all days | yes                           | yes                  |
+| Person                    | Days          | Board gaming night (Thursday) | Escape room (Friday) | Hotel                | Travel costs |
+|---------------------------|---------------|-------------------------------|----------------------|----------------------|--------------|
+| Bernd Sengupta            | all days      | yes                           | yes                  | yes                  | yes          |
+| Daniel Siepmann           | all days      | yes                           | yes                  | no (private lodging) | ?            |
+| Oliver Klee               | all days      | yes                           | yes                  | no                   | no           |
+| Eike Starkmann            | all days      | yes                           | yes                  | yes                  | yes          |
+| Garvin Hicking (probably) | Fr + maybe Sa | no                            | yes                  | no                   | no           |
 
 ## Travel
 
