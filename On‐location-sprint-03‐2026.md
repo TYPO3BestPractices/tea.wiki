@@ -58,6 +58,15 @@ Please also note that reimbursement for hotel costs is [limited to 130€ per ni
 - Thursday night: board gaming night
 - Friday: escape room
 
+## What to do before the sprint
+
+- Make sure you have a GitHub account.
+- Make sure the _public_ SSH key of your laptop is [uploaded to GitHub](https://docs.github.com/en/authentication/connecting-to-github-with-ssh/adding-a-new-ssh-key-to-your-github-account).
+- Make sure your have a [My TYPO3 account](https://my.typo3.org/). (You'll need this to access the TYPO3 Slack workspace.)
+- Make sure your have a [TYPO3 Slack account](https://docs.typo3.org/m/typo3/guide-step-by-step/main/en-us/10GettingStarted/05MeetTheCommunity/SignUpForATypo3SlackAccount.html).
+- Join the [`#best-practices-team` Slack channel](https://typo3.slack.com/archives/CSQ8T0VS5).
+- Make sure Podman (preferred) or Docker is installed on your laptop.
+
 ## What to bring
 
 - your laptop
