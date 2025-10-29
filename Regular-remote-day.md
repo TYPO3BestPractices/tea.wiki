@@ -27,6 +27,7 @@ Planned attendees so far:
 8. Who would be willing to write a (short) report for news.typo3.org?
 9. Create photo (screenshot of huddle) from all participants. Participants can leave the huddle or turn off camera if they prefer not to be on the photo as real human but with their avatar or not at all).
 10. Notify channel that we will skip todays team call, if there would be one.
+11. (only in November): Decide whether to [drop in-between PHP version jobs for unit and functional tests](https://github.com/TYPO3BestPractices/tea/pull/1834)
 
 16:45 finishing huddle (MESZ) agenda:
 
