@@ -83,7 +83,6 @@ We'll provide enough Corona tests so that every attendee can test themselves eve
 
 Also, we'll have a small air filtering device on site.
 
-
 ## Goals for the sprint
 
 - have a good time
