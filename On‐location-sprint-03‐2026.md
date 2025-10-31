@@ -65,7 +65,8 @@ Please also note that reimbursement for hotel costs is [limited to 130€ per ni
 - Make sure your have a [My TYPO3 account](https://my.typo3.org/). (You'll need this to access the TYPO3 Slack workspace.)
 - Make sure your have a [TYPO3 Slack account](https://docs.typo3.org/m/typo3/guide-step-by-step/main/en-us/10GettingStarted/05MeetTheCommunity/SignUpForATypo3SlackAccount.html).
 - Join the [`#best-practices-team` Slack channel](https://typo3.slack.com/archives/CSQ8T0VS5).
-- Make sure Podman (preferred) or Docker is installed on your laptop.
+- Make sure that Docker and DDEV are installed on your laptop.
+- Installing Podman is recommended as well (although not required).
 
 ## What to bring
 
