@@ -72,8 +72,8 @@ Also check out our general team rules at: https://typo3.org/community/teams/best
 ### Technical goals
 
 - [ ] more switching to runTests.sh + more DB support: Oli
-  - [ ] https://github.com/TYPO3BestPractices/tea/issues/1802
-  - [ ] https://github.com/TYPO3BestPractices/tea/issues/1152
+  - [ ] [Switch the code coverage collection on GitHubActions to use `runTests.sh`](https://github.com/TYPO3BestPractices/tea/issues/1802) (issue)
+  - [ ] [Add more DBMS to CI](https://github.com/TYPO3BestPractices/tea/issues/1152) (issue)
 - [ ] move some settings from TypoScript setup to FlexForms: Oli
   - [ ] https://github.com/TYPO3BestPractices/tea/issues/1570
 - [ ] improve the documentation: Karsten
