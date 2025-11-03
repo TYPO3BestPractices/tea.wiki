@@ -71,9 +71,6 @@ Also check out our general team rules at: https://typo3.org/community/teams/best
 
 ### Technical goals
 
-- [ ] add support for V13: Bernd
-  - https://github.com/TYPO3BestPractices/tea/issues/1641
-  - https://github.com/TYPO3BestPractices/tea/pull/1652
 - [ ] more switching to runTests.sh + more DB support: Oli
   - https://github.com/TYPO3BestPractices/tea/issues/1802
   - https://github.com/TYPO3BestPractices/tea/issues/1152
@@ -87,6 +84,9 @@ Also check out our general team rules at: https://typo3.org/community/teams/best
 - [ ] port more FE editor tests from seminars to tea: Daniel
 - [ ] convert access check exceptions in the FE editor to ErrorController actions: Daniel
 - [ ] full CI for weekly (Oli)
+- [ ] add support for V13: Bernd
+  - https://github.com/TYPO3BestPractices/tea/issues/1641
+  - https://github.com/TYPO3BestPractices/tea/pull/1652
 
 ## Attendees and contributors
 
