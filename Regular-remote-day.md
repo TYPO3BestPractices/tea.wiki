@@ -77,7 +77,7 @@ Also check out our general team rules at: https://typo3.org/community/teams/best
 - [ ] add support for V13: Bernd
   - https://github.com/TYPO3BestPractices/tea/issues/1641
   - https://github.com/TYPO3BestPractices/tea/pull/1652
-- [ ] more switching to runTests.sh + more DB support oli
+- [ ] more switching to runTests.sh + more DB support (Oli)
   - https://github.com/TYPO3BestPractices/tea/issues/1802
 - [ ] move some settings from TypoScript setup to FlexForms: Oli
   - https://github.com/TYPO3BestPractices/tea/issues/1570
@@ -86,6 +86,8 @@ Also check out our general team rules at: https://typo3.org/community/teams/best
 - [ ] `runTest.sh` cleanup: Eike
   - https://github.com/TYPO3BestPractices/tea/pull/1689
   - https://github.com/TYPO3BestPractices/tea/issues?q=is%3Aissue%20state%3Aopen%20label%3ArunTests.sh
+- [ ] port more FE editor tests from seminars to tea (Daniel)
+- [ ] convert access check exceptions in the FE editor to ErrorController actions (Daniel)
 
 ## Attendees and contributors
 
