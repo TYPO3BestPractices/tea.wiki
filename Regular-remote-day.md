@@ -92,10 +92,6 @@ Also check out our general team rules at: https://typo3.org/community/teams/best
 
 ## Attendees and contributors
 
-### Attendees
-- @oliverklee
-- @DanielSiepmann
-
 ### First-time contributors
 - None
 
