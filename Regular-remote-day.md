@@ -29,6 +29,8 @@ Planned attendees so far:
 10. Notify channel that we will skip todays team call, if there would be one.
 11. (only in November): Decide whether to [drop in-between PHP version jobs for unit and functional tests](https://github.com/TYPO3BestPractices/tea/pull/1834)
 
+November: Decide on [thinning out the test matrix](https://github.com/TYPO3BestPractices/tea/pull/1834)
+
 16:45 finishing huddle (MESZ) agenda:
 
 1. Party, e.g. number of commits and tasks done today.  
