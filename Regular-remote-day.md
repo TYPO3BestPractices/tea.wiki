@@ -20,9 +20,9 @@ Planned attendees so far:
 1. welcome!
 2. times: 11:00 – 17:00 (Berlin time)
 3. introduction round, and checkin: How am I feeling?
-4. explain sprint goals, and who will work on what today?
 5. sprint rules and roles
 6. explain board, huddle
+4. explain sprint goals, and who will work on what today?
 7. What do I need that the sprint will be awesome for me?
 8. Who would be willing to write a (short) report for news.typo3.org?
 9. Create photo (screenshot of huddle) from all participants. Participants can leave the huddle or turn off camera if they prefer not to be on the photo as real human but with their avatar or not at all).
