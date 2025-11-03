@@ -84,7 +84,7 @@ Also check out our general team rules at: https://typo3.org/community/teams/best
 - [ ] improve the documentation: Karsten
   - https://github.com/TYPO3BestPractices/tea/labels/documentation
 - [ ] `runTest.sh` cleanup: Eike
-  - github.com/TYPO3BestPractices/tea/issues/1345
+  - https://github.com/TYPO3BestPractices/tea/issues/1345
   - https://github.com/TYPO3BestPractices/tea/issues?q=is%3Aissue%20state%3Aopen%20label%3ArunTests.sh
 - [ ] port more FE editor tests from seminars to tea: Daniel
 - [ ] convert access check exceptions in the FE editor to ErrorController actions: Daniel
