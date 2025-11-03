@@ -71,7 +71,8 @@ Also check out our general team rules at: https://typo3.org/community/teams/best
 
 ### Technical goals
 
-- [ ] more switching to runTests.sh + more DB support: Oli
+- [ ] More CI love: Oli
+  - [ ] [Run all unit and functional tests in the scheduled weekly run](https://github.com/TYPO3BestPractices/tea/issues/1848) (issue)
   - [ ] [Switch the code coverage collection on GitHubActions to use `runTests.sh`](https://github.com/TYPO3BestPractices/tea/issues/1802) (issue)
   - [ ] [Add more DBMS to CI](https://github.com/TYPO3BestPractices/tea/issues/1152) (issue)
 - [ ] move some settings from TypoScript setup to FlexForms: Oli
@@ -85,7 +86,6 @@ Also check out our general team rules at: https://typo3.org/community/teams/best
 - [ ] More love for the FE editor tests (Daniel)
   - [ ] [Change the access checks in the FE editor to use the `ErrorController`](https://github.com/TYPO3BestPractices/tea/issues/1844) (issue)
   - [ ] [Port more functional tests for the FE editor from seminars to Tea](https://github.com/TYPO3BestPractices/tea/issues/1846)(issue)
-- [ ] full CI for weekly (Oli)
 - [ ] TYPO3 V13 support (Bernd)
   - [ ] [Make the plugin a CType](https://github.com/TYPO3BestPractices/tea/issues/1332) (issues)
   - [ ] [Add support for TYPO3 V13](https://github.com/TYPO3BestPractices/tea/issues/1641) (issue)
