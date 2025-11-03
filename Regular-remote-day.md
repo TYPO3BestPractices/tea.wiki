@@ -78,7 +78,7 @@ Also check out our general team rules at: https://typo3.org/community/teams/best
   - https://github.com/TYPO3BestPractices/tea/issues/1641
   - https://github.com/TYPO3BestPractices/tea/pull/1652
 - [ ] more switching to runTests.sh + more DB support oli
-  - github.com/TYPO3BestPractices/tea/issues/1802
+  - https://github.com/TYPO3BestPractices/tea/issues/1802
 - [ ] move some settings from TypoScript setup to FlexForms: Oli
   - https://github.com/TYPO3BestPractices/tea/issues/1570
 - [ ] improve the documentation: Karsten
