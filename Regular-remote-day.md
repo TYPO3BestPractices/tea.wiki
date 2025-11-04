@@ -83,7 +83,6 @@ Also check out our general team rules at: https://typo3.org/community/teams/best
   - [ ] [Port our `runTests.sh` cleanup to the Core (as far as possible)](https://github.com/TYPO3BestPractices/tea/issues/1841) (issue)
   - [ ] [issues tagged `runTests.sh`](https://github.com/TYPO3BestPractices/tea/issues?q=is%3Aissue%20state%3Aopen%20label%3ArunTests.sh)
 - [ ] More love for the FE editor tests (Daniel)
-  - [ ] [Change the access checks in the FE editor to use the `ErrorController`](https://github.com/TYPO3BestPractices/tea/issues/1844) (issue)
   - [ ] [Port more functional tests for the FE editor from seminars to Tea](https://github.com/TYPO3BestPractices/tea/issues/1846)(issue)
 - [ ] TYPO3 V13 support (Bernd)
   - [ ] [Make the plugin a CType](https://github.com/TYPO3BestPractices/tea/issues/1332) (issues)
