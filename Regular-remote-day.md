@@ -86,6 +86,7 @@ Also check out our general team rules at: https://typo3.org/community/teams/best
   - [ ] [Add `checkStatic` command to `runTests.sh`](https://github.com/TYPO3BestPractices/tea/issues/1866) (issue)
   - [ ] [Add `fix` command to `runTests.sh`](https://github.com/TYPO3BestPractices/tea/issues/1855) (issue)
   - [ ] [Align the directory and file names in `Build/` with the Core conventions](https://github.com/TYPO3BestPractices/tea/issues/1858) (issue)
+  - [ ] [Migrate from composer scripts to `runTests.sh`](https://github.com/TYPO3BestPractices/tea/issues/1750) (meta-issue)
   - [ ] [issues tagged `runTests.sh`](https://github.com/TYPO3BestPractices/tea/issues?q=is%3Aissue%20state%3Aopen%20label%3ArunTests.sh)
 - [ ] More love for the FE editor tests
   - [ ] Daniel: [Port more functional tests for the FE editor from seminars to Tea](https://github.com/TYPO3BestPractices/tea/issues/1846)(issue) (Daniel)
