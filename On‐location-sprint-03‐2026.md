@@ -42,7 +42,7 @@ Please also note that traveling costs via car are [limited to maximum of 220€]
 
 ## Lodging
 
-Please book the hotel yourself.
+Please book the hotel yourself (including breakfast).
 
 The following hotels are nearby:
 
@@ -53,6 +53,10 @@ The following hotels are nearby:
 - [Hotel zum Löwen](https://www.hotel.de/de/hotel/6013): very nice, clean and tidy :-)
 
 Please also note that reimbursement for hotel costs is [limited to 130€ per night](https://typo3.org/project/association/funding-finances/reimbursement-regulations) (including breakfast).
+
+## Food
+
+Snacks, lunch and dinner will be covered using the team budget.
 
 ## Social activities
 
