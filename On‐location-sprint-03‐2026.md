@@ -94,4 +94,7 @@ Also, we'll have a small air filtering device on site.
 - learn more about best practices in TYPO3 development
 - contribute to the Tea example extension
 - technical goals:
-  - (still to be defined)
+  - docs
+  - improve `runTests.sh`
+  - V13 support
+  - add a BE module + tests
