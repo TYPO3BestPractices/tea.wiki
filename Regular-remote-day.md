@@ -75,19 +75,21 @@ Also check out our general team rules at: https://typo3.org/community/teams/best
   - [ ] [Switch the code coverage collection on GitHubActions to use `runTests.sh`](https://github.com/TYPO3BestPractices/tea/issues/1802) (issue)
   - [ ] [Add more DBMS to CI](https://github.com/TYPO3BestPractices/tea/issues/1152) (issue)
 - [ ] move some settings from TypoScript setup to FlexForms
-  - [ ] [Add flexforms for the Tea plugins](https://github.com/TYPO3BestPractices/tea/issues/1570) (issue) (Oli)
+  - [ ] Oli: [Add flexforms for the Tea plugins](https://github.com/TYPO3BestPractices/tea/issues/1570) (issue)
 - [ ] improve the documentation
   - [ ] [issues tagged "documentation"](https://github.com/TYPO3BestPractices/tea/labels/documentation)
-- [ ] `runTest.sh` cleanup
-  - [x] [Drop the `-e` argument from `runTests.sh`](https://github.com/TYPO3BestPractices/tea/issues/1345) (issue)
+- [ ] `runTest.sh` work
   - [ ] [Port our `runTests.sh` cleanup to the Core (as far as possible)](https://github.com/TYPO3BestPractices/tea/issues/1841) (issue)
+  - [ ] [Add `checkStatic` command to `runTests.sh`](https://github.com/TYPO3BestPractices/tea/issues/1866) (issue)
+  - [ ] [Add `fix` command to `runTests.sh`](https://github.com/TYPO3BestPractices/tea/issues/1855) (issue)
   - [ ] [issues tagged `runTests.sh`](https://github.com/TYPO3BestPractices/tea/issues?q=is%3Aissue%20state%3Aopen%20label%3ArunTests.sh)
 - [ ] More love for the FE editor tests
-  - [ ] [Port more functional tests for the FE editor from seminars to Tea](https://github.com/TYPO3BestPractices/tea/issues/1846)(issue) (Daniel)
+  - [ ] Daniel: [Port more functional tests for the FE editor from seminars to Tea](https://github.com/TYPO3BestPractices/tea/issues/1846)(issue) (Daniel)
 - [ ] TYPO3 V13 support
   - [ ] [Make the plugin a CType](https://github.com/TYPO3BestPractices/tea/issues/1332) (issues)
   - [ ] [Add support for TYPO3 V13](https://github.com/TYPO3BestPractices/tea/issues/1641) (issue)
 - [ ] Add a BE module
+  
 
 ## Attendees and contributors
 
