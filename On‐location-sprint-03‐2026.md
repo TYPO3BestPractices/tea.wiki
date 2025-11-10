@@ -56,7 +56,7 @@ Please also note that reimbursement for hotel costs is [limited to 130€ per ni
 
 ## Food
 
-Snacks, lunch and dinner will be covered using the team budget.
+Snacks, lunch and dinner will be covered using the team budget. If you would like to consume alcoholic beverages, you'll need to pay for those yourself, though.
 
 ## Social activities
 
