@@ -62,7 +62,7 @@ Snacks, lunch and dinner will be covered using the team budget. If you would lik
 ## Social activities
 
 - Thursday night: board gaming night
-- Friday: escape room
+- Friday: [escape room](https://lasertagbonn.de/escaperooms/bonn-friesdorf/)
 
 ## What to do before the sprint
 
