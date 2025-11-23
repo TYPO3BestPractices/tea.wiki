@@ -26,7 +26,6 @@ So far, these developers have registered:
 
 | Person                    | Days          | Board gaming night (Thursday) | Escape room (Friday) | Hotel                | Travel costs |
 |---------------------------|---------------|-------------------------------|----------------------|----------------------|--------------|
-| Bernd Sengupta            | all days      | yes                           | yes                  | yes                  | yes          |
 | Daniel Siepmann           | all days      | yes                           | yes                  | no (private lodging) | no           |
 | Oliver Klee               | all days      | yes                           | yes                  | no                   | no           |
 | Eike Starkmann            | all days      | yes                           | yes                  | yes                  | yes          |
