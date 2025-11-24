@@ -52,7 +52,7 @@ The following hotels are nearby:
 - [Hotel zum Adler](https://www.bestwestern.de/hotels/Bonn-Bad-Godesberg/Best-Western-Hotel-Kaiserhof/hotel)
 - [Hotel zum Löwen](https://www.hotel.de/de/hotel/6013): very nice, clean and tidy :-)
 
-Please also note that reimbursement for hotel costs is [limited to 130€ per night](https://typo3.org/project/association/funding-finances/reimbursement-regulations) (including breakfast).
+Please also note that reimbursement for hotel costs is [limited to 130€ per night](https://docs.typo3.org/m/typo3/guide-policy/main/en-us/Association/ReimbursementRegulations.html) (including breakfast).
 
 ## Food
 
