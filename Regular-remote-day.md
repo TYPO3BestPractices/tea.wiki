@@ -8,7 +8,7 @@
 Planned attendees so far:
 
 - Oli
-- Karsten (?)
+- Karsten
 - Eike
 - Felix (?)
 - …
