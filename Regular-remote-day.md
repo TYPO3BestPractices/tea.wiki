@@ -3,7 +3,7 @@
 [Team Channel on typo3.slack.com](https://app.slack.com/client/T024TUMLZ/CSQ8T0VS5)  
 [Kanban board](https://github.com/orgs/TYPO3BestPractices/projects/2/views/1)
 
-## Next remote day: 2025-12-01 11:00
+## Next remote day: 2026-02-02 11:00
 
 Planned attendees so far:
 
