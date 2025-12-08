@@ -1,4 +1,4 @@
-### We will meet on the first Monday each month starting in 2025 February 3rd from 11 am Europe/Berlin to 5 pm Europe/Berlin on Slack for remote contribution day. 
+### We meet on the first Monday each month from 11 am Europe/Berlin to 5 pm Europe/Berlin on Slack for remote contribution day. 
 
 [Team Channel on typo3.slack.com](https://app.slack.com/client/T024TUMLZ/CSQ8T0VS5)  
 [Kanban board](https://github.com/orgs/TYPO3BestPractices/projects/2/views/1)
