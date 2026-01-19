@@ -31,6 +31,7 @@ So far, these developers have registered:
 | Eike Starkmann            | all days      | yes                           | yes                  | yes                  | yes          |
 | Anna Reiter               | all days      | yes                           | no                   | no                   | no           |
 | Garvin Hicking (probably) | Fr + maybe Sa | no                            | yes                  | no                   | no           |
+| Marcel Küpper             | all days      | yes                           | yes                  | no                   | no           |
 
 ## Travel
 
