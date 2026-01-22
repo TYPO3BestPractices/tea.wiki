@@ -32,6 +32,7 @@ So far, these developers have registered:
 | Anna Reiter               | all days      | yes                           | no                   | no                   | no           |
 | Garvin Hicking (probably) | Fr + maybe Sa | no                            | yes                  | no                   | no           |
 | Marcel Küpper             | all days      | yes                           | yes                  | no                   | no           |
+| Sebastian Bergmann        | Sa            | no                            | no                   | no                   | no           |
 
 ## Travel
 
