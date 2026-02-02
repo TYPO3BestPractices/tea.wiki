@@ -22,7 +22,7 @@ Planned attendees so far:
 5. explain board, huddle
 6. explain sprint goals, and who will work on what today?
 7. What do I need that the sprint will be awesome for me?
-8. Who would be willing to write a (short) report for news.typo3.com?
+8. Who would be willing to write a (short) report for [news.typo3.com](https://news.typo3.com/)?
 9. Create photo (screenshot of huddle) from all participants. Participants can leave the huddle or turn off camera if they prefer not to be on the photo as real human but with their avatar or not at all).
 10. Notify channel that we will skip today's team call, if there would be one.
 
