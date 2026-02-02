@@ -71,8 +71,8 @@ Also check out our general team rules at: https://typo3.community/contribute/tea
 ### Technical goals
 
 - [ ] More CI love
-  - [ ] Get the [stylelint update](https://github.com/TYPO3BestPractices/tea/pull/1946) to work (Anna)
   - [x] [composer-unused job is failing on CI](https://github.com/TYPO3BestPractices/tea/issues/1939) (issue) (Oli)
+  - [ ] Get the [stylelint update](https://github.com/TYPO3BestPractices/tea/pull/1946) to work (Anna)
   - [ ] [Add composer caching for GitHub Actions that use  `runTests.sh` now](https://github.com/TYPO3BestPractices/tea/issues/1675) (issue) (Oli)
   - [ ] [Run all unit and functional tests in the scheduled weekly run](https://github.com/TYPO3BestPractices/tea/issues/1848) (issue)
   - [ ] [Switch the code coverage collection on GitHubActions to use `runTests.sh`](https://github.com/TYPO3BestPractices/tea/issues/1802) (issue)
@@ -80,6 +80,7 @@ Also check out our general team rules at: https://typo3.community/contribute/tea
   - [ ] [Migrate from coveralls.io to CodeCoverageSummary](https://github.com/TYPO3BestPractices/tea/issues/1817) (issue)
 - [ ] `runTest.sh` work
   - [ ] Check the TODOs in [Stefan's PR](https://github.com/TYPO3BestPractices/tea/pull/1936) (Oli)
+  - [ ] [`runTests.sh` throws an error removing a network (Podman only)](https://github.com/TYPO3BestPractices/tea/issues/1825) (issue)
   - [ ] [Align our `runTests.sh` with the Core instance more](https://github.com/TYPO3BestPractices/tea/issues/1841) (issue)
   - [ ] [Add `checkStatic` command to `runTests.sh`](https://github.com/TYPO3BestPractices/tea/issues/1866) (issue)
   - [ ] [Add `fix` command to `runTests.sh`](https://github.com/TYPO3BestPractices/tea/issues/1855) (issue)
