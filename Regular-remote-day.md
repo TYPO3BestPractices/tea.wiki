@@ -3,14 +3,15 @@
 [Team Channel on typo3.slack.com](https://app.slack.com/client/T024TUMLZ/CSQ8T0VS5)  
 [Kanban board](https://github.com/orgs/TYPO3BestPractices/projects/2/views/1)
 
-## Next remote day: 2026-02-02 11:00
+## Next remote day: 2026-03-02 11:00
 
 Planned attendees so far:
 
 - Eike
 - Oli
-- Daniel
 - Anna
+- Karsten?
+- Felix?
 
 11:00 (Berlin time) kick-off Huddle agenda:
 
@@ -77,14 +78,14 @@ Also check out our general team rules at: https://typo3.community/contribute/tea
   - [ ] [Add support for TYPO3 V13](https://github.com/TYPO3BestPractices/tea/issues/1641) (issue)
 - [ ] More CI love
   - [x] [composer-unused job is failing on CI](https://github.com/TYPO3BestPractices/tea/issues/1939) (issue) (Oli)
-  - [ ] Get the [stylelint update](https://github.com/TYPO3BestPractices/tea/pull/1946) to work (Anna)
+  - [x] Get the [stylelint update](https://github.com/TYPO3BestPractices/tea/pull/1946) to work (Anna)
   - [ ] [Add composer caching for GitHub Actions that use  `runTests.sh` now](https://github.com/TYPO3BestPractices/tea/issues/1675) (issue) (Oli)
   - [ ] [Run all unit and functional tests in the scheduled weekly run](https://github.com/TYPO3BestPractices/tea/issues/1848) (issue)
   - [ ] [Switch the code coverage collection on GitHubActions to use `runTests.sh`](https://github.com/TYPO3BestPractices/tea/issues/1802) (issue)
   - [ ] [Add more DBMS to CI](https://github.com/TYPO3BestPractices/tea/issues/1152) (issue)
   - [ ] [Migrate from coveralls.io to CodeCoverageSummary](https://github.com/TYPO3BestPractices/tea/issues/1817) (issue)
 - [ ] `runTest.sh` work
-  - [ ] Check the TODOs in [Stefan's PR](https://github.com/TYPO3BestPractices/tea/pull/1936) (Oli)
+  - [x] Check the TODOs in [Stefan's PR](https://github.com/TYPO3BestPractices/tea/pull/1936) (Oli)
   - [ ] [Unit and functional tests cannot determine the entry script after `composer check:composer:psr-verify`](https://github.com/TYPO3BestPractices/tea/issues/1948) (issue)
   - [ ] [`runTests.sh` throws an error removing a network (Podman only)](https://github.com/TYPO3BestPractices/tea/issues/1825) (issue)
   - [ ] [Align our `runTests.sh` with the Core instance more](https://github.com/TYPO3BestPractices/tea/issues/1841) (issue)
