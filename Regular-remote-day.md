@@ -62,6 +62,7 @@ Also check out our general team rules at: https://typo3.community/contribute/tea
 ## Sprint goals
 
 ### Overall goals
+
 * have a good time
 * learn new things
 * find out if you'd like to join the Best Practices team
@@ -76,10 +77,6 @@ Also check out our general team rules at: https://typo3.community/contribute/tea
   - [ ] [Switch the code coverage collection on GitHubActions to use `runTests.sh`](https://github.com/TYPO3BestPractices/tea/issues/1802) (issue)
   - [ ] [Add more DBMS to CI](https://github.com/TYPO3BestPractices/tea/issues/1152) (issue)
   - [ ] [Migrate from coveralls.io to CodeCoverageSummary](https://github.com/TYPO3BestPractices/tea/issues/1817) (issue)
-- [ ] move some settings from TypoScript setup to FlexForms
-  - [ ] Oli: [Add flexforms for the Tea plugins](https://github.com/TYPO3BestPractices/tea/issues/1570) (issue)
-- [ ] improve the documentation
-  - [ ] [issues tagged "documentation"](https://github.com/TYPO3BestPractices/tea/labels/documentation)
 - [ ] `runTest.sh` work
   - [ ] Check the TODOs in [Stefan's PR](https://github.com/TYPO3BestPractices/tea/pull/1936) (Oli)
   - [ ] [Align our `runTests.sh` with the Core instance more](https://github.com/TYPO3BestPractices/tea/issues/1841) (issue)
@@ -96,12 +93,19 @@ Also check out our general team rules at: https://typo3.community/contribute/tea
   - [ ] [Make the plugin a CType](https://github.com/TYPO3BestPractices/tea/issues/1332) (issues)
   - [ ] [Add support for TYPO3 V13](https://github.com/TYPO3BestPractices/tea/issues/1641) (issue)
 - [ ] Add a BE module
-  
+- [ ] improve the documentation
+  - [ ] [issues tagged "documentation"](https://github.com/TYPO3BestPractices/tea/labels/documentation)  
 
 ## Attendees and contributors
 
+- Anna
+- Daniel
+- Eike
+- Oli
+
 ### First-time contributors
-- None
+
+- Anna
 
 ## Learnings
 
