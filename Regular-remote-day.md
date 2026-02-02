@@ -36,8 +36,7 @@ Planned attendees so far:
 3. Mention upcoming sprint date and focus (if decided yet).
 4. Who will attend our next sprint?
 5. Mention next team call on Slack (https://notes.typo3.org/JKT4Cr6tSZehjq0Nu8o65g#).
-6. Archive the Done column.
-7. Checkout: How am I feeling?
+6. Checkout: How am I feeling?
 
 Feedback:
 - consistently use Berlin time and 24-hour time format (as UTC tends to confuse people)
