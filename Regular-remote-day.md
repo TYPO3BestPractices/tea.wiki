@@ -81,7 +81,6 @@ Also check out our general team rules at: https://typo3.community/contribute/tea
 - [ ] `runTest.sh` work
   - [ ] Check the TODOs in [Stefan's PR](https://github.com/TYPO3BestPractices/tea/pull/1936) (Oli)
   - [ ] [Align our `runTests.sh` with the Core instance more](https://github.com/TYPO3BestPractices/tea/issues/1841) (issue)
-  - [ ] [Error on execute `composerNormalize` from `runTests.sh` locally ](https://github.com/TYPO3BestPractices/tea/issues/1856)(issue)
   - [ ] [Add `checkStatic` command to `runTests.sh`](https://github.com/TYPO3BestPractices/tea/issues/1866) (issue)
   - [ ] [Add `fix` command to `runTests.sh`](https://github.com/TYPO3BestPractices/tea/issues/1855) (issue)
   - [ ] [Check if we should adapt our RST rendering check to what the Core does](https://github.com/TYPO3BestPractices/tea/issues/1711) (issue)
