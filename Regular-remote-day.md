@@ -29,8 +29,8 @@ Planned attendees so far:
 16:45 finishing huddle (MESZ) agenda:
 
 1. Party, e.g. number of commits and tasks done today.  
-   `git fetch; git log --format=format:"%h %an %s" ae69a09..origin/main | grep -v dependabot`  
-   https://github.com/TYPO3BestPractices/tea/commits/main?since=2025-11-03&until=2025-11-03
+   `git fetch; git log --format=format:"%h %an %s" 6259f94..origin/main | grep -v dependabot`  
+   https://github.com/TYPO3BestPractices/tea/commits/main?since=2026-02-01&until=2026-02-03
 2. Everyone: What do you have to celebrate, which overall goals did you reach, suggestions for next time?
 3. Mention upcoming sprint date and focus (if decided yet).
 4. Who will attend our next sprint?
@@ -57,7 +57,7 @@ Feedback:
 * We all do our best to help each other.
 * Ping others via chat if you have questions. That way we can focus on our work and listen to music or whatever helps each of us.
 
-Also check out our general team rules at: https://typo3.org/community/teams/best-practices#c13052
+Also check out our general team rules at: https://typo3.community/contribute/teams-committees/best-practices
 
 ## Sprint goals
 
