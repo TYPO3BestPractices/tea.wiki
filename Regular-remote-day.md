@@ -71,8 +71,8 @@ Also check out our general team rules at: https://typo3.org/community/teams/best
 ### Technical goals
 
 - [ ] More CI love
-  - [ ] Check the TODOs in Stefan's PR
-  - [ ] Get the eslint update green
+  - [ ] Check the TODOs in Stefan's PR (Oli)
+  - [ ] Get the eslint update green (Oli)
   - [ ] [In the `check:static` Composer script, lint the PHP before running the fixer](https://github.com/TYPO3BestPractices/tea/issues/1859) (issue)
   - [ ] [Unify the Composer script names related to PHP-CS-Fixer](https://github.com/TYPO3BestPractices/tea/issues/1861) (issue)
   - [ ] [Add composer caching for GitHub Actions that use  `runTests.sh` now](https://github.com/TYPO3BestPractices/tea/issues/1675) (issue)
