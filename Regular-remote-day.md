@@ -40,6 +40,7 @@ Planned attendees so far:
 
 Feedback:
 - consistently use Berlin time and 24-hour time format (as UTC tends to confuse people)
+- prepare the sprint goals (this page) before the sprint
 
 ## Prepare for sprint
 
