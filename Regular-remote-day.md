@@ -70,6 +70,11 @@ Also check out our general team rules at: https://typo3.community/contribute/tea
 
 ### Technical goals
 
+- [x] More love for the FE editor tests
+  - [x] Daniel: [Port more functional tests for the FE editor from seminars to Tea](https://github.com/TYPO3BestPractices/tea/issues/1846)(issue) (Daniel)
+- [ ] TYPO3 V13 support
+  - [ ] [Make the plugin a CType](https://github.com/TYPO3BestPractices/tea/issues/1332) (issues)
+  - [ ] [Add support for TYPO3 V13](https://github.com/TYPO3BestPractices/tea/issues/1641) (issue)
 - [ ] More CI love
   - [x] [composer-unused job is failing on CI](https://github.com/TYPO3BestPractices/tea/issues/1939) (issue) (Oli)
   - [ ] Get the [stylelint update](https://github.com/TYPO3BestPractices/tea/pull/1946) to work (Anna)
@@ -88,11 +93,6 @@ Also check out our general team rules at: https://typo3.community/contribute/tea
   - [ ] [Check if we should adapt our RST rendering check to what the Core does](https://github.com/TYPO3BestPractices/tea/issues/1711) (issue)
   - [ ] [Migrate from composer scripts to `runTests.sh`](https://github.com/TYPO3BestPractices/tea/issues/1750) (meta-issue)
   - [ ] [issues tagged `runTests.sh`](https://github.com/TYPO3BestPractices/tea/issues?q=is%3Aissue%20state%3Aopen%20label%3ArunTests.sh)
-- [x] More love for the FE editor tests
-  - [x] Daniel: [Port more functional tests for the FE editor from seminars to Tea](https://github.com/TYPO3BestPractices/tea/issues/1846)(issue) (Daniel)
-- [ ] TYPO3 V13 support
-  - [ ] [Make the plugin a CType](https://github.com/TYPO3BestPractices/tea/issues/1332) (issues)
-  - [ ] [Add support for TYPO3 V13](https://github.com/TYPO3BestPractices/tea/issues/1641) (issue)
 - [ ] Add a BE module
 - [ ] improve the documentation
   - [ ] [issues tagged "documentation"](https://github.com/TYPO3BestPractices/tea/labels/documentation)  
