@@ -33,7 +33,7 @@ So far, these developers have registered:
 | Garvin Hicking (probably) | Fr + maybe Sa | no                            | yes                  | no                   | no           |
 | Marcel Küpper             | all days      | yes                           | yes                  | no                   | no           |
 | Sebastian Bergmann        | Sa            | no                            | no                   | no                   | no           |
-| Heiko Hardt               | ?             | ?                             | ?                    | ?                    | ?            |
+| Heiko Hardt               | all days      | yes                           | yes                  | yes                  | no           |
 
 ## Travel
 
