@@ -33,6 +33,7 @@ So far, these developers have registered:
 | Garvin Hicking (probably) | Fr + maybe Sa | no                            | yes                  | no                   | no           |
 | Marcel Küpper             | all days      | yes                           | yes                  | no                   | no           |
 | Sebastian Bergmann        | Sa            | no                            | no                   | no                   | no           |
+| Heiko Hardt               | ?             | ?                             | ?                    | ?                    | ?            |
 
 ## Travel
 
@@ -96,7 +97,8 @@ Also, we'll have a small air filtering device on site.
 - learn more about best practices in TYPO3 development
 - contribute to the Tea example extension
 - technical goals:
-  - docs
-  - improve `runTests.sh`
   - V13 support
+  - improve `runTests.sh`
+  - improve CI
   - add a BE module + tests
+  - docs
