@@ -71,21 +71,16 @@ Also check out our general team rules at: https://typo3.community/contribute/tea
 
 ### Technical goals
 
-- [x] More love for the FE editor tests
-  - [x] Daniel: [Port more functional tests for the FE editor from seminars to Tea](https://github.com/TYPO3BestPractices/tea/issues/1846)(issue) (Daniel)
 - [ ] TYPO3 V13 support
   - [ ] [Make the plugin a CType](https://github.com/TYPO3BestPractices/tea/issues/1332) (issues)
   - [ ] [Add support for TYPO3 V13](https://github.com/TYPO3BestPractices/tea/issues/1641) (issue)
 - [ ] More CI love
-  - [x] [composer-unused job is failing on CI](https://github.com/TYPO3BestPractices/tea/issues/1939) (issue) (Oli)
-  - [x] Get the [stylelint update](https://github.com/TYPO3BestPractices/tea/pull/1946) to work (Anna)
   - [ ] [Add composer caching for GitHub Actions that use  `runTests.sh` now](https://github.com/TYPO3BestPractices/tea/issues/1675) (issue) (Oli)
   - [ ] [Run all unit and functional tests in the scheduled weekly run](https://github.com/TYPO3BestPractices/tea/issues/1848) (issue)
   - [ ] [Switch the code coverage collection on GitHubActions to use `runTests.sh`](https://github.com/TYPO3BestPractices/tea/issues/1802) (issue)
   - [ ] [Add more DBMS to CI](https://github.com/TYPO3BestPractices/tea/issues/1152) (issue)
   - [ ] [Migrate from coveralls.io to CodeCoverageSummary](https://github.com/TYPO3BestPractices/tea/issues/1817) (issue)
 - [ ] `runTest.sh` work
-  - [x] Check the TODOs in [Stefan's PR](https://github.com/TYPO3BestPractices/tea/pull/1936) (Oli)
   - [ ] [Unit and functional tests cannot determine the entry script after `composer check:composer:psr-verify`](https://github.com/TYPO3BestPractices/tea/issues/1948) (issue)
   - [ ] [`runTests.sh` throws an error removing a network (Podman only)](https://github.com/TYPO3BestPractices/tea/issues/1825) (issue)
   - [ ] [Align our `runTests.sh` with the Core instance more](https://github.com/TYPO3BestPractices/tea/issues/1841) (issue)
@@ -100,14 +95,11 @@ Also check out our general team rules at: https://typo3.community/contribute/tea
 
 ## Attendees and contributors
 
-- Anna
-- Daniel
-- Eike
-- Oli
+- …
 
 ### First-time contributors
 
-- Anna
+- 
 
 ## Learnings
 
