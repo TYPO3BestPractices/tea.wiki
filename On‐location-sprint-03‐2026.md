@@ -52,7 +52,7 @@ The following hotels are nearby:
 - [TinyTwice Hotel](https://www.twicehotels.de/bonn): modern and very nicely decorated
 - [Insel Hotel](https://www.inselhotel.com/de/)
 - [Best Western Hotel Kaiserhof](https://www.bestwestern.de/hotels/Bonn-Bad-Godesberg/Best-Western-Hotel-Kaiserhof/hotel): a bit on the older and stuffy side
-- [Hotel zum Adler](https://www.bestwestern.de/hotels/Bonn-Bad-Godesberg/Best-Western-Hotel-Kaiserhof/hotel)
+- [Hotel zum Adler](https://zumadler.hotelbonn.net/de/)
 - [Hotel zum Löwen](https://www.hotel.de/de/hotel/6013): very nice, clean and tidy :-)
 
 Please also note that reimbursement for hotel costs is [limited to 130€ per night](https://docs.typo3.org/m/typo3/guide-policy/main/en-us/Association/ReimbursementRegulations.html) (including breakfast).
