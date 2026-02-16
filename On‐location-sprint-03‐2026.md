@@ -4,7 +4,7 @@ Meet the Best Practices Team, learn best practices for TYPO3 extension developme
 
 March 26-28, 2026 (Thursday through Saturday)
 
-We'll start around 10:00 on the first day and end around 18:00 on the last day. 
+We'll start around 11:00 on the first day and end around 18:00 on the last day. 
 
 ## Location and venue
 
