@@ -34,6 +34,7 @@ So far, these developers have registered:
 | Marcel Küpper             | all days      | yes                           | yes                  | no                   | no           |
 | Sebastian Bergmann        | Sa            | no                            | no                   | no                   | no           |
 | Heiko Hardt               | all days      | yes                           | yes                  | yes                  | no           |
+| Felix Althaus             | all days      | yes                           | yes                  | yes                  | yes          |
 
 ## Travel
 
