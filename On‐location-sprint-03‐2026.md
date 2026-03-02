@@ -35,6 +35,7 @@ So far, these developers have registered:
 | Sebastian Bergmann        | no  | no  | yes | no                            | no                   | no                   | no           |
 | Heiko Hardt               | yes | yes | yes | yes                           | yes                  | yes                  | no           |
 | Felix Althaus             | yes | yes | yes | yes                           | yes                  | yes                  | yes          |
+| 9                         | 7   | 8   | 8-9 | 7                             | 7                    | 3                    | 2            |
 
 ## Travel
 
