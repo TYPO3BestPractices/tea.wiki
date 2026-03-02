@@ -24,17 +24,17 @@ It will greatly help us plan if your register as early as possible. Thanks!
 
 So far, these developers have registered:
 
-| Person                    | Days          | Board gaming night (Thursday) | Escape room (Friday) | Hotel                | Travel costs |
-|---------------------------|---------------|-------------------------------|----------------------|----------------------|--------------|
-| Daniel Siepmann           | all days      | yes                           | yes                  | no (private lodging) | no           |
-| Oliver Klee               | all days      | yes                           | yes                  | no                   | no           |
-| Eike Starkmann            | all days      | yes                           | yes                  | yes                  | yes          |
-| Anna Reiter               | all days      | yes                           | no                   | no                   | no           |
-| Garvin Hicking (probably) | Fr + maybe Sa | no                            | yes                  | no                   | no           |
-| Marcel Küpper             | all days      | yes                           | yes                  | no                   | no           |
-| Sebastian Bergmann        | Sa            | no                            | no                   | no                   | no           |
-| Heiko Hardt               | all days      | yes                           | yes                  | yes                  | no           |
-| Felix Althaus             | all days      | yes                           | yes                  | yes                  | yes          |
+| Person                    | Thu | Fri | Sat | Board gaming night (Thursday) | Escape room (Friday) | Hotel                | Travel costs |
+|---------------------------|-----|-----|-----|-------------------------------|----------------------|----------------------|--------------|
+| Daniel Siepmann           | yes | yes | yes | yes                           | yes                  | no (private lodging) | no           |
+| Oliver Klee               | yes | yes | yes | yes                           | yes                  | no                   | no           |
+| Eike Starkmann            | yes | yes | yes | yes                           | yes                  | yes                  | yes          |
+| Anna Reiter               | yes | yes | yes | yes                           | no                   | no                   | no           |
+| Garvin Hicking (probably) | no  | yes | ?   | no                            | yes                  | no                   | no           |
+| Marcel Küpper             | yes | yes | yes | yes                           | yes                  | no                   | no           |
+| Sebastian Bergmann        | no  | no  | yes | no                            | no                   | no                   | no           |
+| Heiko Hardt               | yes | yes | yes | yes                           | yes                  | yes                  | no           |
+| Felix Althaus             | yes | yes | yes | yes                           | yes                  | yes                  | yes          |
 
 ## Travel
 
