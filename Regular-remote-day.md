@@ -3,14 +3,15 @@
 [Team Channel on typo3.slack.com](https://app.slack.com/client/T024TUMLZ/CSQ8T0VS5)  
 [Kanban board](https://github.com/orgs/TYPO3BestPractices/projects/2/views/1)
 
-## Next remote day: 2026-03-02 11:00
+## Next remote day: 2026-05-04 11:00
 
 Planned attendees so far:
 
 - Anna
+- Daniel
 - Eike
-- Felix
-- Karsten (until 14:00/14:30)
+- Felix?
+- Karsten?
 - Oli
 
 11:00 (Berlin time) kick-off Huddle agenda:
