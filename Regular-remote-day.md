@@ -9,6 +9,7 @@ Planned attendees so far:
 
 - Anna
 - Eike
+- Felix
 - Karsten (until 14:00/14:30)
 - Oli
 
