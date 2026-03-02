@@ -30,12 +30,12 @@ So far, these developers have registered:
 | Oliver Klee               | yes | yes | yes | yes                           | yes                  | no                   | no           |
 | Eike Starkmann            | yes | yes | yes | yes                           | yes                  | yes                  | yes          |
 | Anna Reiter               | yes | yes | yes | yes                           | no                   | no                   | no           |
-| Garvin Hicking (probably) | no  | yes | ?   | no                            | yes                  | no                   | no           |
+| Garvin Hicking (probably) | no  | yes | no  | no                            | yes                  | no                   | no           |
 | Marcel Küpper             | yes | yes | yes | yes                           | yes                  | no                   | no           |
 | Sebastian Bergmann        | no  | no  | yes | no                            | no                   | no                   | no           |
 | Heiko Hardt               | yes | yes | yes | yes                           | yes                  | yes                  | no           |
 | Felix Althaus             | yes | yes | yes | yes                           | yes                  | yes                  | yes          |
-| 9                         | 7   | 8   | 8-9 | 7                             | 7                    | 3                    | 2            |
+| 9                         | 7   | 8   | 8   | 7                             | 7                    | 3                    | 2            |
 
 ## Travel
 
