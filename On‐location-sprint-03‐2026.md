@@ -14,6 +14,10 @@ Bonn, Germany
 Zanderstr. 7<br/>
 53177 Bonn
 
+We'll be in the workshop room ("Schulungsraum").
+
+When you enter the building, you'll need to sign in using the guest list at the reception desk at the ground floor. When you leave the building, you'll need to sign out in the guest list again.
+
 ## Registration
 
 Please contact Oliver Klee via email (oliver DOT klee AT typo3 DOT org) or TYPO3 Slack to register, including which days you'd like to attend.
