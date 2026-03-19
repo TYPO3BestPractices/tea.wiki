@@ -129,6 +129,7 @@ Also, we'll have a small air filtering device on site.
   - north/south
   - east/west
   - experience with TYPO3
+  - experience with the Best Practices Team
 - fruit salad
   - shared things
   - unique things
