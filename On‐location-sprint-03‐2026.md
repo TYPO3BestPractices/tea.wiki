@@ -137,3 +137,17 @@ Also, we'll have a small air filtering device on site.
   - reimbursement
 - sprint rules
 - sprint goals
+
+## Board games (for 7 persons)
+
+Oli:
+
+- der verrückte Professor
+- Psychiatrie
+- Kontakt
+- Codenames
+- Privacy 2
+- Tabu
+- Mayday! Mayday!
+- Nobody is Perfect
+- Teamwork
