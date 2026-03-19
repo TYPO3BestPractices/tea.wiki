@@ -120,3 +120,20 @@ Also, we'll have a small air filtering device on site.
   - improve CI
   - add a BE module + tests
   - docs
+
+## Kickoff round
+
+- Mirko Mondsüchtig
+- positioning:
+  - traveling distance
+  - north/south
+  - east/west
+  - experience with TYPO3
+- fruit salad
+  - shared things
+  - unique things
+- organizational stuff
+  - times & activities, morning and evening rounds
+  - reimbursement
+- sprint rules
+- sprint goals
