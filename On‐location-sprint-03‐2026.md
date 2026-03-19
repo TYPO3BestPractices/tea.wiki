@@ -152,3 +152,15 @@ Oli:
 - Mayday! Mayday!
 - Nobody is Perfect
 - Teamwork
+
+## Oli's haul list
+
+- board games
+- CO2 detector
+- Corona tests
+- 2 crates of Mate
+- Flipchart sheets
+- sticky tape
+- snacks
+- laptop, keyboard, mouse
+- koosh ball (or stuffed toy)
