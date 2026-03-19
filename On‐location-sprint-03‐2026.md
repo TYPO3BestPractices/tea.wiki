@@ -134,6 +134,7 @@ Also, we'll have a small air filtering device on site.
   - unique things
 - organizational stuff
   - times & activities, morning and evening rounds
+  - does anyone want/need beer for the gaming night?
   - reimbursement
 - sprint rules
 - sprint goals
