@@ -160,9 +160,10 @@ Oli:
 - board games
 - CO2 detector
 - Corona tests
-- 2 crates of Mate
+- 2 crates of Club-Mate
 - Flipchart sheets
 - sticky tape
 - snacks
 - laptop, keyboard, mouse
 - koosh ball (or stuffed toy)
+- multi-plugs
