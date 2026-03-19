@@ -137,7 +137,8 @@ Also, we'll have a small air filtering device on site.
   - reimbursement
 - sprint rules
 - sprint goals
-- pairing for onboarding
+- starting round
+- pairing for onboarding (veterans stand up)
 
 ## Board games (for 7 persons)
 
