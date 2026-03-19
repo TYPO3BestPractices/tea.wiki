@@ -4,7 +4,7 @@ Meet the Best Practices Team, learn best practices for TYPO3 extension developme
 
 March 26-28, 2026 (Thursday through Saturday)
 
-We'll start around 11:00 on the first day and end around 18:00 on the last day. 
+We'll start **around 11:00 on the first day** and end around 18:00 on the last day. 
 
 ## Location and venue
 
@@ -16,7 +16,7 @@ Zanderstr. 7<br/>
 
 We'll be in the workshop room ("Schulungsraum").
 
-When you enter the building, you'll need to sign in using the guest list at the reception desk at the ground floor. When you leave the building, you'll need to sign out in the guest list again.
+When you enter the building, you'll need to sign in using the guest list at the reception desk at the ground floor. When you leave the building for the evening, you'll need to sign out in the guest list again. (You don't need to sign out and in again for lunch or for smoke breaks.)
 
 ## Registration
 
@@ -67,6 +67,17 @@ Please also note that reimbursement for hotel costs is [limited to 130€ per ni
 ## Food
 
 Snacks, lunch and dinner will be covered using the team budget. If you would like to consume alcoholic beverages, you'll need to pay for those yourself, though.
+
+### Lunch
+
+- [Beef Buddies](https://beefbuddies-delivery.de/beef-buddies-bonn) (with vegetarian options)
+- Haus des Döner (next to the Beef Buddies)
+- Sunny's Grill & Backwaren, Max-Planck-Straße 9, 53177 Bonn
+
+### Dinner
+
+- Al Safa, Alte Bahnhofstr. 32, closes at 23:00
+- Anami Asian Fusion, Am Kurpark 5, 53177 Bonn, closes at 21:00
 
 ## Social activities
 
