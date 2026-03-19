@@ -145,6 +145,7 @@ Oli:
 - der verrückte Professor
 - Psychiatrie
 - Kontakt
+- Reise nach Kanikano
 - Codenames
 - Privacy 2
 - Tabu
