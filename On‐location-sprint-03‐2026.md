@@ -137,6 +137,12 @@ Also, we'll have a small air filtering device on site.
   - times & activities, morning and evening rounds
   - does anyone want/need beer for the gaming night?
   - reimbursement
+  - daily corona tests
+  - leave if you are sick
+  - hat: ventilation & CO2 meter
+  - hat: news article
+  - hat: pictures
+  - everybody okay to appear on pictures that will be on the news article and shared in the Slack channel?
 - sprint rules
 - sprint goals
 - starting round
