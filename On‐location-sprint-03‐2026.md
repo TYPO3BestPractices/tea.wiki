@@ -142,6 +142,7 @@ Also, we'll have a small air filtering device on site.
   - hat: ventilation & CO2 meter
   - hat: news article
   - hat: pictures
+  - hat: Kanban Board
   - everybody okay to appear on pictures that will be on the news article and shared in the Slack channel?
 - sprint rules
 - sprint goals
