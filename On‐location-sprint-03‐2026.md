@@ -167,12 +167,13 @@ Oli:
 
 ## Oli's haul list
 
-- CO2 detector
-- Corona tests
-- 2 crates of Club-Mate
-- flipchart sheets
-- sticky tape (for the flipchart sheets)
-- snacks
-- keyboard, mouse
-- koosh ball (or stuffed toy)
-- multi-plugs
+- [x] CO2 detector
+- [x] Corona tests
+- [ ] 2 crates of Club-Mate
+- [ ] flipchart sheets
+- [ ] sticky tape (for the flipchart sheets)
+- [ ] snacks
+- [ ] keyboard, mouse
+- [ ] koosh ball (or stuffed toy)
+- [x] multi-plugs
+- [ ] air filter
