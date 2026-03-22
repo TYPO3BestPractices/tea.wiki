@@ -165,7 +165,7 @@ Oli:
 - Nobody is Perfect
 - Teamwork
 
-## Oli's haul list
+## Oli's personal haul list
 
 - [x] CO2 detector
 - [x] Corona tests
@@ -177,3 +177,5 @@ Oli:
 - [ ] koosh ball (or stuffed toy)
 - [x] multi-plugs
 - [ ] air filter
+- [ ] oat milk
+- [ ] tea bags
