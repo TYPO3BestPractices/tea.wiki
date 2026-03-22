@@ -100,6 +100,7 @@ Snacks, lunch and dinner will be covered using the team budget. If you would lik
 - your favorite game for the board gaming night
 - a refillable water bottle (the tap water in Bonn is very good, and we won't provide any bottled water)
 - comfy shoes (if you prefer to not wear your street shoes all day long)
+- noise-canceling headphones
 
 ## Infection prevention
 
@@ -166,13 +167,12 @@ Oli:
 
 ## Oli's haul list
 
-- board games
 - CO2 detector
 - Corona tests
 - 2 crates of Club-Mate
-- Flipchart sheets
-- sticky tape
+- flipchart sheets
+- sticky tape (for the flipchart sheets)
 - snacks
-- laptop, keyboard, mouse
+- keyboard, mouse
 - koosh ball (or stuffed toy)
 - multi-plugs
