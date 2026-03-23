@@ -39,7 +39,7 @@ So far, these developers have registered:
 | Heiko Hardt               | yes | yes | yes | yes                           | yes                  | yes                  | no           |
 | Felix Althaus             | yes | yes | yes | yes                           | yes                  | yes                  | yes          |
 | Nicolai Schirawski        | yes | yes | yes | no                            | yes                  | yes                  | yes          |
-| 10                        | 8   | 9   | 8   | 7                             | 8                    | 4                    | 3            |
+| 9                         | 8   | 9   | 8   | 7                             | 8                    | 4                    | 3            |
 
 ## Travel
 
