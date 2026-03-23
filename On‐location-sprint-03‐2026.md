@@ -158,7 +158,8 @@ Also, we'll have a small air filtering device on site.
 
 ## Goodbye round
 
-- What is my precious?
+- Whose secret friend was I?
+- What is "my precious"?
 - What have I learned?
 - What did I really like?
 - Ideas for improvement for the next sprint?
