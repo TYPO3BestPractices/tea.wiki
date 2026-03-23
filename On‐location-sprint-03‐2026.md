@@ -100,6 +100,7 @@ Snacks, lunch and dinner will be covered using the team budget. If you would lik
 - a refillable water bottle (the tap water in Bonn is very good, and we won't provide any bottled water)
 - comfy shoes (if you prefer to not wear your street shoes all day long)
 - noise-canceling headphones
+- a jacket that works with temperatures between 2 and 8 °C in the evenings (without much rain)
 
 ## Infection prevention
 
