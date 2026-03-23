@@ -158,11 +158,12 @@ Also, we'll have a small air filtering device on site.
 
 ## Goodbye round
 
-- Whose secret friend was I?
+- How am I feeling now?
 - What is "my precious"?
 - What have I learned?
 - What did I really like?
 - Ideas for improvement for the next sprint?
+- Whose secret friend was I?
 - Would I like to I attend the next remote sprint (Monday, May 4th, 11:00)?
 - Would I be interested in joining the Best Practices team?
 
