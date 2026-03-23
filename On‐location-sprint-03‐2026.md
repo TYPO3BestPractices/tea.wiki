@@ -116,6 +116,7 @@ Also, we'll have a small air filtering device on site.
 - learn more about best practices in TYPO3 development
 - contribute to the Tea example extension
 - technical goals:
+  - decide (as a time) whether we want to work on best practices regarding AI skills, see: https://typo3.slack.com/archives/CSQ8T0VS5/p1774277977449789
   - V13 support
   - improve `runTests.sh`
   - improve CI
