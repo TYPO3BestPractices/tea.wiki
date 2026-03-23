@@ -36,11 +36,10 @@ So far, these developers have registered:
 | Anna Reiter               | yes | yes | yes | yes                           | no                   | no                   | no           |
 | Garvin Hicking (probably) | no  | yes | no  | no                            | yes                  | no                   | no           |
 | Marcel Küpper             | yes | yes | yes | yes                           | yes                  | no                   | no           |
-| Sebastian Bergmann        | no  | no  | yes | no                            | no                   | no                   | no           |
 | Heiko Hardt               | yes | yes | yes | yes                           | yes                  | yes                  | no           |
 | Felix Althaus             | yes | yes | yes | yes                           | yes                  | yes                  | yes          |
 | Nicolai Schirawski        | yes | yes | yes | no                            | yes                  | yes                  | yes          |
-| 10                        | 8   | 9   | 9   | 7                             | 8                    | 4                    | 3            |
+| 10                        | 8   | 9   | 8   | 7                             | 8                    | 4                    | 3            |
 
 ## Travel
 
