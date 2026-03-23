@@ -136,8 +136,12 @@ Also, we'll have a small air filtering device on site.
   - shared things
   - unique things
 - organizational stuff
-  - times & activities, morning and evening rounds
-  - does anyone want/need beer for the gaming night?
+  - When to start Saturday and Sunday morning?
+  - When to end on Saturday?
+  - daily morning and evening rounds
+  - Who would like to join the Critical Mass on Friday 18:00?
+  - Who would be up to a last shared dinner on Saturday?
+  - Does anyone want/need beer for the gaming night?
   - reimbursement
   - daily corona tests
   - leave if you are sick
@@ -145,11 +149,20 @@ Also, we'll have a small air filtering device on site.
   - hat: news article
   - hat: pictures
   - hat: Kanban Board
-  - everybody okay to appear on pictures that will be on the news article and shared in the Slack channel?
+  - Is everybody okay to appear on pictures that will be on the news article and shared in the Slack channel?
 - sprint rules
 - sprint goals
 - starting round
 - pairing for onboarding (veterans stand up)
+
+## Goodbye round
+
+- What is my precious?
+- What have I learned?
+- What did I really like?
+- Ideas for improvement for the next sprint?
+- Would I like to I attend the next remote sprint (Monday, May 4th, 11:00)?
+- Would I be interested in joining the Best Practices team?
 
 ## Board games (for 7 persons)
 
