@@ -166,6 +166,7 @@ Also, we'll have a small air filtering device on site.
 - Whose secret friend was I?
 - Would I like to I attend the next remote sprint (Monday, May 4th, 11:00)?
 - Would I be interested in joining the Best Practices team?
+- Would we like to have another on-site sprint in 2027?
 
 ## Board games (for 7 persons)
 
