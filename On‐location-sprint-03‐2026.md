@@ -76,7 +76,7 @@ Snacks, lunch and dinner will be covered using the team budget. If you would lik
 ### Dinner
 
 - Tuesday: Al Safa, Alte Bahnhofstr. 32, 53173 Bonn, +49 228 1807670, closes at 23:00
-- Friday: Anami Asian Fusion, Am Kurpark 5, 53177 Bonn, +49 228 37749100 closes at 21:00
+- Friday: [Anami Asian Fusion](https://www.anami-asian-restaurant.de/), Am Kurpark 5, 53177 Bonn, +49 228 37749100 closes at 21:00
 
 ## Social activities
 
