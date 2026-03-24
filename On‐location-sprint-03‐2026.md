@@ -16,7 +16,7 @@ Zanderstr. 7<br/>
 
 We'll be in the workshop room ("Schulungsraum").
 
-When you enter the building, you'll need to sign in using the guest list at the reception desk at the ground floor. When you leave the building for the evening, you'll need to sign out in the guest list again. (You don't need to sign out and in again for lunch or for smoke breaks.)
+When you enter the building on Thursday, you'll need to sign in using the guest list at the reception desk at the ground floor.
 
 ## Registration
 
