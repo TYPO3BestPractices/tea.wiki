@@ -102,7 +102,7 @@ Snacks, lunch and dinner will be covered using the team budget. If you would lik
 - comfy shoes (if you prefer to not wear your street shoes all day long)
 - noise-canceling headphones
 - a jacket that works with temperatures between 2 and 8 °C in the evenings (without much rain)
-- comfy shoes for walking to the escape room
+- comfy shoes for walking 20-30 minutes to the escape room
 
 ## Infection prevention
 
