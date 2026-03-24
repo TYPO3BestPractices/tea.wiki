@@ -75,8 +75,8 @@ Snacks, lunch and dinner will be covered using the team budget. If you would lik
 
 ### Dinner
 
-- Al Safa, Alte Bahnhofstr. 32, closes at 23:00
-- Anami Asian Fusion, Am Kurpark 5, 53177 Bonn, closes at 21:00
+- Tuesday: Al Safa, Alte Bahnhofstr. 32, 53173 Bonn, +49 228 1807670, closes at 23:00
+- Friday: Anami Asian Fusion, Am Kurpark 5, 53177 Bonn, +49 228 37749100 closes at 21:00
 
 ## Social activities
 
@@ -141,7 +141,9 @@ Also, we'll have a small air filtering device on site.
   - When to start Saturday and Sunday morning?
   - When to end on Saturday?
   - daily morning and evening rounds
-  - Who would like to join the Critical Mass on Friday 18:00?
+  - Who would like to join the Critical Mass on Friday 18:00 (and hence won't be at the dinner)?
+  - dinner time Tuesday: booked for 18:00
+  - dinner time Friday
   - Who would be up to a last shared dinner on Saturday?
   - Does anyone want/need beer for the gaming night?
   - reimbursement
