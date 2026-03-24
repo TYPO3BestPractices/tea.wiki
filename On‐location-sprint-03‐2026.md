@@ -82,7 +82,7 @@ Snacks, lunch and dinner will be covered using the team budget. If you would lik
 
 - Thursday night: board gaming night
 - Friday 18:00: [Critical Mass](https://criticalmass.in/bonn)
-- Friday 21:00: [escape room](https://lasertagbonn.de/escaperooms/bonn-friesdorf/) - We'll need to be at their location at 20:30.
+- Friday 20:00: [escape room](https://lasertagbonn.de/escaperooms/bonn-friesdorf/) - We'll need to be at their location 30min earlier, i.e. 20:00.
 
 ## What to do before the sprint
 
