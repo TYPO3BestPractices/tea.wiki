@@ -71,9 +71,9 @@ Snacks, lunch and dinner will be covered using the team budget. If you would lik
 
 ### Lunch
 
-- [Beef Buddies](https://beefbuddies-delivery.de/beef-buddies-bonn) (with vegetarian options)
-- Haus des Döner (next to the Beef Buddies)
-- Sunny's Grill & Backwaren, Max-Planck-Straße 9, 53177 Bonn
+- Tuesday: [Beef Buddies](https://beefbuddies-delivery.de/beef-buddies-bonn) (with vegetarian options)
+- Friday: Haus des Döner (next to the Beef Buddies)
+- Saturday: Sunny's Grill & Backwaren, Max-Planck-Straße 9, 53177 Bonn
 
 ### Dinner
 
