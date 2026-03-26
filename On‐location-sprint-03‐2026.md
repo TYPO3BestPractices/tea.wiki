@@ -4,7 +4,9 @@ Meet the Best Practices Team, learn best practices for TYPO3 extension developme
 
 March 26-28, 2026 (Thursday through Saturday)
 
-We'll start **around 11:00 on the first day** and end around 18:00 on the last day. 
+We'll start around 11:00 on the first day. On Friday and Saturday, we start around 10:15.
+
+On Saturday, we end at 17:45.
 
 ## Location and venue
 
@@ -75,8 +77,8 @@ Snacks, lunch and dinner will be covered using the team budget. If you would lik
 
 ### Dinner
 
-- Tuesday: [Al Safa](https://alsafarestaurant.com/), Alte Bahnhofstr. 32, 53173 Bonn, +49 228 1807670, closes at 23:00
-- Friday: [Anami Asian Fusion](https://www.anami-asian-restaurant.de/), Am Kurpark 5, 53177 Bonn, +49 228 37749100 closes at 21:00
+- Tuesday 18:00: [Anami Asian Fusion](https://www.anami-asian-restaurant.de/), Am Kurpark 5, 53177 Bonn, +49 228 37749100 closes at 21:00
+- Friday 18:00: [Al Safa](https://alsafarestaurant.com/), Alte Bahnhofstr. 32, 53173 Bonn, +49 228 1807670, closes at 23:00
 
 ## Social activities
 
