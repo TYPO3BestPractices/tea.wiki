@@ -212,6 +212,8 @@ Oli:
 - flexibly accommodating for everybody's needs (e.g., Critical Mass)
 - the location
 
+Most of all, everybody was part of the two main sprint goals "have fun" and "learn new things".
+
 ### Ideas for improvement for the next sprints
 
 - allow people to enter the location earlier (e.g. around 09:00) to do some work before the morning round
