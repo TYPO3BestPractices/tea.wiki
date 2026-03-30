@@ -225,5 +225,5 @@ We very much would like to do this again - and all current attendees would be in
 Possible locations:
 
 - Bonn: Elaine/Entirely (assuming they still have the big office)
-- Cologne: Digitas
+- Cologne: Digitas (probably)
 - Berlin: undkonsort_innen
