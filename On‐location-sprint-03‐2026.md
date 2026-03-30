@@ -188,7 +188,7 @@ Oli:
 - Nobody is Perfect
 - Teamwork
 
-## Provisions amount for a group of 8 for 3 days (including a gaming night)
+## Provisions for a group of 8 for 3 days (including a gaming night)
 
 - 24 multi-virus test kits
 - 1 crate of Club-Mate
@@ -199,3 +199,31 @@ Oli:
 - 2 4-packs of trail mix single-serving bags
 - 1 pack of granola or protein bars
 - 1 packet of small tomatoes
+
+## Feedback from the sprint
+
+### Things that were awesome
+
+- the group dynamic
+- the social events (gaming night, escape room)
+- the diversity of the group
+- the group size (8 people)
+- going for a walk
+- flexibly accommodating for everybody's needs (e.g., Critical Mass)
+- the location
+
+### Ideas for improvement for the next sprints
+
+- allow people to enter the location earlier (e.g. around 09:00) to do some work before the morning round
+- for lunch on the first day, order food so we have more time for work
+- energizers every few hours to keep the energy up and to get some exercise
+
+### The next on-location sprint
+
+We very much would like to do this again - and all current attendees would be interested in joining again!
+
+Possible locations:
+
+- Bonn: Elaine/Entirely (assuming they still have the big office)
+- Cologne: Digitas
+- Berlin: undkonsort_innen
