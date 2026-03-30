@@ -187,3 +187,15 @@ Oli:
 - Mayday! Mayday!
 - Nobody is Perfect
 - Teamwork
+
+## Provisions amount for a group of 8 for 3 days (including a gaming night)
+
+- 24 multi-virus test kits
+- 1 crate of Club-Mate
+- 1kg apples
+- 3 bags of wine gum (or something similar)
+- 2 boxes of cookies
+- 1 tin of peanuts
+- 2 4-packs of trail mix single-serving bags
+- 1 pack of granola or protein bars
+- 1 packet of small tomatoes
