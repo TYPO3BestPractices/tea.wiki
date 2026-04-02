@@ -73,9 +73,9 @@ Also check out our general team rules at: https://typo3.community/contribute/tea
 
 ### Technical goals
 
-- [ ] TYPO3 V13 support
-  - [ ] [Make the plugin a CType](https://github.com/TYPO3BestPractices/tea/issues/1332) (issues) (Eike)
-  - [ ] [Add support for TYPO3 V13](https://github.com/TYPO3BestPractices/tea/issues/1641) (issue) (Eike)
+- [ ] extend BE module + functional tests
+  - [ ] [Add a fulltext search to backend module](https://github.com/TYPO3BestPractices/tea/issues/2039) (issue)
+  - [ ] [Add a delete button to each tea within the backend module](https://github.com/TYPO3BestPractices/tea/issues/2038) (issue)
 - [ ] More CI love
   - [ ] [Add composer caching for GitHub Actions that use  `runTests.sh` now](https://github.com/TYPO3BestPractices/tea/issues/1675) (issue) (Oli)
   - [ ] [Run all unit and functional tests in the scheduled weekly run](https://github.com/TYPO3BestPractices/tea/issues/1848) (issue)
