@@ -80,8 +80,8 @@ Also check out our general team rules at: https://typo3.community/contribute/tea
 - [ ] More CI love
   - [ ] Oli: [Always have a PHP and TYPO3 version matrix for the PHP-related CI jobs](https://github.com/TYPO3BestPractices/tea/issues/1954) (issue)
   - [ ] [Add composer caching for GitHub Actions that use  `runTests.sh` now](https://github.com/TYPO3BestPractices/tea/issues/1675) (issue) (Oli)
-  - [ ] [Run all unit and functional tests in the scheduled weekly run](https://github.com/TYPO3BestPractices/tea/issues/1848) (issue)
   - [ ] [Add more DBMS to CI](https://github.com/TYPO3BestPractices/tea/issues/1152) (issue)
+  - [ ] [Run all unit and functional tests in the scheduled weekly run](https://github.com/TYPO3BestPractices/tea/issues/1848) (issue)
 - [ ] `runTest.sh` work
   - [ ] [Unit and functional tests cannot determine the entry script after `composer check:composer:psr-verify`](https://github.com/TYPO3BestPractices/tea/issues/1948) (issue) (Oli)
   - [ ] [Switch the code coverage collection on GitHubActions to use `runTests.sh`](https://github.com/TYPO3BestPractices/tea/issues/1802) (issue) (Oli)
