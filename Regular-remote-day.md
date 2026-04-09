@@ -78,7 +78,9 @@ Also check out our general team rules at: https://typo3.community/contribute/tea
   - [ ] [Add a fulltext search to backend module](https://github.com/TYPO3BestPractices/tea/issues/2039) (issue)
   - [ ] [Add a delete button to each tea within the backend module](https://github.com/TYPO3BestPractices/tea/issues/2038) (issue)
 - [ ] More CI love
-  - [ ] Oli: [Always have a PHP and TYPO3 version matrix for the PHP-related CI jobs](https://github.com/TYPO3BestPractices/tea/issues/1954) (issue)
+  - [ ] [Fix `package.json` to unblock Dependabot updates](https://github.com/TYPO3BestPractices/tea/issues/2071) (issue)
+  - [ ] [Use `rawMessage` in PHPStan baseline](https://github.com/TYPO3BestPractices/tea/issues/2072) (issue)
+  - [ ] **Oli**: [Always have a PHP and TYPO3 version matrix for the PHP-related CI jobs](https://github.com/TYPO3BestPractices/tea/issues/1954) (issue)
   - [ ] [Add composer caching for GitHub Actions that use  `runTests.sh` now](https://github.com/TYPO3BestPractices/tea/issues/1675) (issue) (Oli)
   - [ ] [Add more DBMS to CI](https://github.com/TYPO3BestPractices/tea/issues/1152) (issue)
   - [ ] [Run all unit and functional tests in the scheduled weekly run](https://github.com/TYPO3BestPractices/tea/issues/1848) (issue)
