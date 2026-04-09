@@ -78,6 +78,7 @@ Also check out our general team rules at: https://typo3.community/contribute/tea
   - [ ] [Add a fulltext search to backend module](https://github.com/TYPO3BestPractices/tea/issues/2039) (issue)
   - [ ] [Add a delete button to each tea within the backend module](https://github.com/TYPO3BestPractices/tea/issues/2038) (issue)
 - [ ] More CI love
+  - [ ] Oli: [Always have a PHP and TYPO3 version matrix for the PHP-related CI jobs](https://github.com/TYPO3BestPractices/tea/issues/1954) (issue)
   - [ ] [Add composer caching for GitHub Actions that use  `runTests.sh` now](https://github.com/TYPO3BestPractices/tea/issues/1675) (issue) (Oli)
   - [ ] [Run all unit and functional tests in the scheduled weekly run](https://github.com/TYPO3BestPractices/tea/issues/1848) (issue)
   - [ ] [Add more DBMS to CI](https://github.com/TYPO3BestPractices/tea/issues/1152) (issue)
@@ -91,7 +92,6 @@ Also check out our general team rules at: https://typo3.community/contribute/tea
   - [ ] [Check if we should adapt our RST rendering check to what the Core does](https://github.com/TYPO3BestPractices/tea/issues/1711) (issue)
   - [ ] [Migrate from composer scripts to `runTests.sh`](https://github.com/TYPO3BestPractices/tea/issues/1750) (meta-issue) (Karsten)
   - [ ] [issues tagged `runTests.sh`](https://github.com/TYPO3BestPractices/tea/issues?q=is%3Aissue%20state%3Aopen%20label%3ArunTests.sh)
-- [ ] Add a BE module
 - [ ] improve the documentation
   - [ ] [issues tagged "documentation"](https://github.com/TYPO3BestPractices/tea/labels/documentation)  
 
