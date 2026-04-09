@@ -80,13 +80,13 @@ Also check out our general team rules at: https://typo3.community/contribute/tea
 - [ ] More CI love
   - [ ] [Fix `package.json` to unblock Dependabot updates](https://github.com/TYPO3BestPractices/tea/issues/2071) (issue)
   - [ ] [Use `rawMessage` in PHPStan baseline](https://github.com/TYPO3BestPractices/tea/issues/2072) (issue)
-  - [ ] **Oli**: [Always have a PHP and TYPO3 version matrix for the PHP-related CI jobs](https://github.com/TYPO3BestPractices/tea/issues/1954) (issue)
-  - [ ] [Add composer caching for GitHub Actions that use  `runTests.sh` now](https://github.com/TYPO3BestPractices/tea/issues/1675) (issue) (Oli)
+  - [ ] [Always have a PHP and TYPO3 version matrix for the PHP-related CI jobs](https://github.com/TYPO3BestPractices/tea/issues/1954) (issue) **Oli**
+  - [ ] [Add composer caching for GitHub Actions that use  `runTests.sh` now](https://github.com/TYPO3BestPractices/tea/issues/1675) (issue)
   - [ ] [Add more DBMS to CI](https://github.com/TYPO3BestPractices/tea/issues/1152) (issue)
   - [ ] [Run all unit and functional tests in the scheduled weekly run](https://github.com/TYPO3BestPractices/tea/issues/1848) (issue)
 - [ ] `runTest.sh` work
-  - [ ] [Unit and functional tests cannot determine the entry script after `composer check:composer:psr-verify`](https://github.com/TYPO3BestPractices/tea/issues/1948) (issue) (Oli)
-  - [ ] [Switch the code coverage collection on GitHubActions to use `runTests.sh`](https://github.com/TYPO3BestPractices/tea/issues/1802) (issue) (Oli)
+  - [ ] [Unit and functional tests cannot determine the entry script after `composer check:composer:psr-verify`](https://github.com/TYPO3BestPractices/tea/issues/1948) (issue)
+  - [ ] [Switch the code coverage collection on GitHubActions to use `runTests.sh`](https://github.com/TYPO3BestPractices/tea/issues/1802) (issue)
   - [ ] [`runTests.sh` throws an error removing a network (Podman only)](https://github.com/TYPO3BestPractices/tea/issues/1825) (issue)
   - [ ] [Align our `runTests.sh` with the Core instance more](https://github.com/TYPO3BestPractices/tea/issues/1841) (issue) (Felix)
   - [ ] [Add `checkStatic` command to `runTests.sh`](https://github.com/TYPO3BestPractices/tea/issues/1866) (issue)
