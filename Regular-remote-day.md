@@ -12,7 +12,6 @@ Planned attendees so far:
 - Felix?
 - Heiko?
 - Karsten
-- Marcel
 - Oli
 
 11:00 (Berlin time) kick-off Huddle agenda:
