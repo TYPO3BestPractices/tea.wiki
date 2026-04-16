@@ -199,6 +199,7 @@ Oli:
 - 2 4-packs of trail mix single-serving bags
 - 1 pack of granola or protein bars
 - 1 packet of small tomatoes
+- 2 liter of oat milk
 
 ## Feedback from the sprint
 
