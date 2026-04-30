@@ -10,6 +10,7 @@ Planned attendees so far:
 - Anna
 - Eike
 - Felix?
+- Hermann
 - Karsten
 - Oli
 
