@@ -85,11 +85,8 @@ Also check out our general team rules at: https://typo3.community/contribute/tea
   - [ ] [Run all unit and functional tests in the scheduled weekly run](https://github.com/TYPO3BestPractices/tea/issues/1848) (issue)
 - [ ] `runTest.sh` work
   - [ ] [Unit and functional tests cannot determine the entry script after `composer check:composer:psr-verify`](https://github.com/TYPO3BestPractices/tea/issues/1948) (issue)
-  - [ ] [Switch the code coverage collection on GitHubActions to use `runTests.sh`](https://github.com/TYPO3BestPractices/tea/issues/1802) (issue)
-  - [ ] [`runTests.sh` throws an error removing a network (Podman only)](https://github.com/TYPO3BestPractices/tea/issues/1825) (issue)
+  - [ ] [Switch the code coverage collection on GitHubActions to use `runTests.sh`](https://github.com/TYPO3BestPractices/tea/issues/1802) (issue) (Stefan)
   - [ ] [Align our `runTests.sh` with the Core instance more](https://github.com/TYPO3BestPractices/tea/issues/1841) (issue) (Felix)
-  - [ ] [Add `checkStatic` command to `runTests.sh`](https://github.com/TYPO3BestPractices/tea/issues/1866) (issue)
-  - [ ] [Add `fix` command to `runTests.sh`](https://github.com/TYPO3BestPractices/tea/issues/1855) (issue)
   - [ ] [Check if we should adapt our RST rendering check to what the Core does](https://github.com/TYPO3BestPractices/tea/issues/1711) (issue)
   - [ ] [Migrate from composer scripts to `runTests.sh`](https://github.com/TYPO3BestPractices/tea/issues/1750) (meta-issue) (Karsten)
   - [ ] [issues tagged `runTests.sh`](https://github.com/TYPO3BestPractices/tea/issues?q=is%3Aissue%20state%3Aopen%20label%3ArunTests.sh)
