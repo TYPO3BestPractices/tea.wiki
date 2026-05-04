@@ -83,6 +83,7 @@ Also check out our general team rules at: https://typo3.community/contribute/tea
   - [ ] [Add a delete button to each tea within the backend module](https://github.com/TYPO3BestPractices/tea/issues/2038) (issue)
 - [ ] More CI love
   - [ ] [Run all unit and functional tests in the scheduled weekly run](https://github.com/TYPO3BestPractices/tea/issues/1848) (issue)
+  - [ ] [Enable `engine-strict` for NPM](https://github.com/TYPO3BestPractices/tea/issues/2098) (issue)
 - [ ] `runTest.sh` work
   - [ ] [Unit and functional tests cannot determine the entry script after `composer check:composer:psr-verify`](https://github.com/TYPO3BestPractices/tea/issues/1948) (issue)
   - [ ] [Switch the code coverage collection on GitHubActions to use `runTests.sh`](https://github.com/TYPO3BestPractices/tea/issues/1802) (issue) (Stefan)
