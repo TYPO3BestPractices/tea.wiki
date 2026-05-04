@@ -78,17 +78,17 @@ Also check out our general team rules at: https://typo3.community/contribute/tea
 ### Technical goals
 
 - [ ] extend BE module + functional tests
-  - [ ] [Use the page tree in the BE module](https://github.com/TYPO3BestPractices/tea/issues/2075) (issue)
-  - [ ] [Add a fulltext search to backend module](https://github.com/TYPO3BestPractices/tea/issues/2039) (issue)
-  - [ ] [Add a delete button to each tea within the backend module](https://github.com/TYPO3BestPractices/tea/issues/2038) (issue)
+  - [ ] [Use the page tree in the BE module](https://github.com/TYPO3BestPractices/tea/issues/2075)
+  - [ ] [Add a fulltext search to backend module](https://github.com/TYPO3BestPractices/tea/issues/2039)
+  - [ ] [Add a delete button to each tea within the backend module](https://github.com/TYPO3BestPractices/tea/issues/2038)
 - [ ] More CI love
-  - [ ] [Run all unit and functional tests in the scheduled weekly run](https://github.com/TYPO3BestPractices/tea/issues/1848) (issue)
-  - [ ] [Enable `engine-strict` for NPM](https://github.com/TYPO3BestPractices/tea/issues/2098) (issue)
+  - [ ] [Check if we should adapt our RST rendering check to what the Core does](https://github.com/TYPO3BestPractices/tea/issues/1711) (Karsten)
+  - [ ] [Run all unit and functional tests in the scheduled weekly run](https://github.com/TYPO3BestPractices/tea/issues/1848)
+  - [ ] [Enable `engine-strict` for NPM](https://github.com/TYPO3BestPractices/tea/issues/2098)
 - [ ] `runTest.sh` work
-  - [ ] [Unit and functional tests cannot determine the entry script after `composer check:composer:psr-verify`](https://github.com/TYPO3BestPractices/tea/issues/1948) (issue)
-  - [ ] [Switch the code coverage collection on GitHubActions to use `runTests.sh`](https://github.com/TYPO3BestPractices/tea/issues/1802) (issue) (Stefan)
-  - [ ] [Align our `runTests.sh` with the Core instance more](https://github.com/TYPO3BestPractices/tea/issues/1841) (issue) (Felix)
-  - [ ] [Check if we should adapt our RST rendering check to what the Core does](https://github.com/TYPO3BestPractices/tea/issues/1711) (issue)
+  - [ ] [Unit and functional tests cannot determine the entry script after `composer check:composer:psr-verify`](https://github.com/TYPO3BestPractices/tea/issues/1948)
+  - [ ] [Switch the code coverage collection on GitHubActions to use `runTests.sh`](https://github.com/TYPO3BestPractices/tea/issues/1802) (Stefan)
+  - [ ] [Align our `runTests.sh` with the Core instance more](https://github.com/TYPO3BestPractices/tea/issues/1841) (Felix)
   - [ ] [Migrate from composer scripts to `runTests.sh`](https://github.com/TYPO3BestPractices/tea/issues/1750) (meta-issue) (Karsten)
   - [ ] [issues tagged `runTests.sh`](https://github.com/TYPO3BestPractices/tea/issues?q=is%3Aissue%20state%3Aopen%20label%3ArunTests.sh)
 - [ ] improve the documentation
