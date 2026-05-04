@@ -20,6 +20,11 @@ Planned attendees so far:
 1. welcome!
 2. times: 11:00 – 17:00 (Berlin time)
 3. introduction round, and check-in: How am I feeling?
+  - organizational stuff:
+    - times today: 11:00-15:45
+    - 14:00: feedback & closing with Hermann
+    - closing round: 15:25
+    - Hermann's mentor today: Eike
 4. sprint rules and roles
 5. explain board, huddle
 6. explain sprint goals, and who will work on what today?
