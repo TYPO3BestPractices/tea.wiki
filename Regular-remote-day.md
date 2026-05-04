@@ -45,8 +45,10 @@ Planned attendees so far:
 6. Checkout: How am I feeling?
 
 Feedback:
+
 - consistently use Berlin time and 24-hour time format (as UTC tends to confuse people)
 - prepare the sprint goals (this page) before the sprint
+- mark in Slack (with eyes) if someone starts a review
 
 ## Prepare for sprint
 
