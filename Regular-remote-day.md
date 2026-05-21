@@ -23,18 +23,14 @@ Planned attendees so far:
 1. welcome!
 2. times: 11:00 – 17:00 (Berlin time)
 3. introduction round, and check-in: How am I feeling?
-  - organizational stuff:
-    - times today: 11:00-15:45
-    - 14:00: feedback & closing with Hermann
-    - closing round: 15:25
-    - Hermann's mentor today: Eike
-4. sprint rules and roles
-5. explain board, huddle
-6. explain sprint goals, and who will work on what today?
-7. What do I need that the sprint will be awesome for me?
-8. Who would be willing to write a (short) report for [news.typo3.com](https://news.typo3.com/)?
-9. Create photo (screenshot of huddle) from all participants. Participants can leave the huddle or turn off camera if they prefer not to be on the photo as real human but with their avatar or not at all).
-10. Notify channel that we will skip today's team call, if there would be one.
+4. organizational stuff
+5. sprint rules and roles
+6. explain board, huddle
+7. explain sprint goals, and who will work on what today?
+8. What do I need that the sprint will be awesome for me?
+9. Who would be willing to write a (short) report for [news.typo3.com](https://news.typo3.com/)?
+10. Create photo (screenshot of huddle) from all participants. Participants can leave the huddle or turn off camera if they prefer not to be on the photo as real human but with their avatar or not at all).
+11. Notify channel that we will skip today's team call, if there would be one.
 
 16:45 finishing huddle (MESZ) agenda:
 
@@ -89,7 +85,6 @@ Also check out our general team rules at: https://typo3.community/contribute/tea
 - [ ] More CI love
   - [ ] [Check if we should adapt our RST rendering check to what the Core does](https://github.com/TYPO3BestPractices/tea/issues/1711) (Karsten)
   - [ ] [Run all unit and functional tests in the scheduled weekly run](https://github.com/TYPO3BestPractices/tea/issues/1848)
-  - [ ] [Enable `engine-strict` for NPM](https://github.com/TYPO3BestPractices/tea/issues/2098)
   - [ ] [Split the PHPStan jobs](https://github.com/TYPO3BestPractices/tea/issues/1827)
 - [ ] `runTest.sh` work
   - [ ] [Move the checking and fixing functions into reusable Bash functions](https://github.com/TYPO3BestPractices/tea/issues/2009) (Anna)
