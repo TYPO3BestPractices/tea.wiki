@@ -83,7 +83,6 @@ Also check out our general team rules at: https://typo3.community/contribute/tea
   - [ ] [Add a fulltext search to backend module](https://github.com/TYPO3BestPractices/tea/issues/2039)
   - [ ] [Add a delete button to each tea within the backend module](https://github.com/TYPO3BestPractices/tea/issues/2038)
 - [ ] More CI love
-  - [ ] [Check if we should adapt our RST rendering check to what the Core does](https://github.com/TYPO3BestPractices/tea/issues/1711) (Karsten)
   - [ ] [Run all unit and functional tests in the scheduled weekly run](https://github.com/TYPO3BestPractices/tea/issues/1848)
   - [ ] [Split the PHPStan jobs](https://github.com/TYPO3BestPractices/tea/issues/1827)
 - [ ] `runTest.sh` work
