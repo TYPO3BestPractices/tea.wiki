@@ -86,6 +86,7 @@ Also check out our general team rules at: https://typo3.community/contribute/tea
   - [ ] [Split the PHPStan jobs](https://github.com/TYPO3BestPractices/tea/issues/1827)
   - [ ] [Harden our GitHub workflows](https://github.com/TYPO3BestPractices/tea/issues/2132)
 - [ ] `runTest.sh` work
+  - [ ] [Allow TTY/non-interactive detection in runTests.sh](https://github.com/TYPO3BestPractices/tea/issues/2142)
   - [ ] [Move the checking and fixing functions into reusable Bash functions](https://github.com/TYPO3BestPractices/tea/issues/2009) (Anna)
   - [ ] [Unify and streamline the `runTest.sh` commands](https://github.com/TYPO3BestPractices/tea/issues/2052)
   - [ ] [Unit and functional tests cannot determine the entry script after `composer check:composer:psr-verify`](https://github.com/TYPO3BestPractices/tea/issues/1948)
