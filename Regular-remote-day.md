@@ -1,4 +1,4 @@
-# Date and time, Kanban board
+# :calendar: Date and time, Kanban board
 
 - Date:
   - first Monday of each month
@@ -9,7 +9,7 @@
 - We start with a huddle in the [Team Channel on typo3.slack.com](https://app.slack.com/client/T024TUMLZ/CSQ8T0VS5).
 - [Kanban board](https://github.com/orgs/TYPO3BestPractices/projects/2/views/1)
 
-## Prepare for sprint if you would like to attend
+## :clipboard: Prepare for sprint if you would like to attend
 
 1. Check out our https://github.com/TYPO3BestPractices/tea/blob/main/CONTRIBUTING.md
 2. Please install ext:tea https://github.com/TYPO3BestPractices/tea/  
@@ -19,7 +19,7 @@
 3. Ensure the extension is working.
 4. Chat up one of the [team members](https://typo3.community/contribute/teams-committees/best-practices) on TYPO3 Slack and share your GitHub username so we can invite you.
 
-## Preparation for the sprint (for the organizers)
+## :clipboard: Preparation for the sprint (for the organizers)
 
 - archive the "done" column in the board
 - update the list of planned attendees according to the planning from our team calls
@@ -28,7 +28,7 @@
 - add new tasks to the technical goals in this document
 - clean up and prioritize the Kanban board
 
-## Attendees (planned) for the next sprint
+## :construction_worker: Attendees (planned) for the next sprint
 
 - Anna
 - Eike
@@ -37,12 +37,12 @@
 - Karsten
 - Oli
 
-## Kick-off huddle at 11:00 (Berlin time)
+## :video_camera: Kick-off huddle at 11:00 (Berlin time)
 
-- Welcome!
-- check-in: How am I feeling?
-- introduction round (if someone new is attending)
-- organizational stuff
+- :wave: Welcome!
+- :heart: check-in: How am I feeling?
+- :name_badge: introduction round (if someone new is attending)
+- :clipboard: organizational stuff
   - times: 11:00-17:00, finishing huddle at 16:45
     - Do we need to change today's times?
   - Post on the team channel if you have a question or need help.
@@ -53,14 +53,22 @@
     - Put the :white_check_mark: reaction on a "need a review" when you have finished a review, and remove the :eyes: reaction.
     - A single positive review from a team member is a enough for a merge.
   - anything else?
-- sprint rules
+- :bookmark_tabs: sprint rules
   - There are no stupid questions.
   - We go out of our way to treat each other well.
   - We all do our best to help each other.
   - Ping others via chat if you have questions. That way we can focus on our work and listen to music or whatever helps each of us.
   - Also check out our general team rules at: https://typo3.community/contribute/teams-committees/best-practices
+- :tophat: Roles
+  - everybody:
+    - :construction_worker: contributor: create PRs
+    - :eyes: reviewer: review PRs
+  - team members
+    - :octocat: reviewer/merger: review and merge PRs
+    - :angel: supporter: help and support people
+    - :musical_score: process builder: facilitate the process and organize the sprint
 
-5. sprint rules and roles
+
 6. explain board, huddle
 7. explain sprint goals, and who will work on what today?
 8. What do I need that the sprint will be awesome for me?
