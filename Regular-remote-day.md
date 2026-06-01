@@ -1,4 +1,4 @@
-# TYPO3 Best Practices monthly remote sprint
+# :runner: TYPO3 Best Practices monthly remote sprint
 
 ## :calendar: Date and time, Kanban board
 
