@@ -120,6 +120,12 @@ We do the kick-off call as a Slack huddle in the [Team Channel on typo3.slack.co
 - :calendar: Planning: next sprint
   - date: 2026-07-06
   - Who will be there?
+    - Hermann
+    - Oli
+    - Eike
+    - Anna
+    - Felix?
+    - Karsten
 - :heart: Checkout round: How am I feeling?
 
 :speech_balloon: Feedback items and learnings from today:
