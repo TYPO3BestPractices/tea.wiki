@@ -1,6 +1,6 @@
 # :runner: TYPO3 Best Practices monthly remote sprint
 
-## :calendar: Date and time, Kanban board
+## :calendar: Date and time
 
 - Date:
   - first Monday of each month
@@ -8,7 +8,10 @@
     - 2026-06-01
     - 2026-07-06
 - Time: 11:00-17:00 (Berlin time)
-- We start with a huddle in the [Team Channel on typo3.slack.com](https://app.slack.com/client/T024TUMLZ/CSQ8T0VS5).
+
+## :telephone_receiver: Communication channels
+
+- We use the [Team Channel on typo3.slack.com](https://app.slack.com/client/T024TUMLZ/CSQ8T0VS5) for chat and group calls/huddles.
 - [Kanban board](https://github.com/orgs/TYPO3BestPractices/projects/2/views/1)
 
 ## :clipboard: Prepare for sprint if you would like to attend
@@ -39,7 +42,9 @@
 - Karsten
 - Oli
 
-## :video_camera: Kick-off huddle at 11:00 (Berlin time)
+## :video_camera: Kick-off call at 11:00 (Berlin time)
+
+We do the kick-off call as a Slack huddle in the [Team Channel on typo3.slack.com](https://app.slack.com/client/T024TUMLZ/CSQ8T0VS5).
 
 - :wave: Welcome!
 - :heart: check-in: How am I feeling?
