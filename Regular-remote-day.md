@@ -9,15 +9,6 @@
 - We start with a huddle in the [Team Channel on typo3.slack.com](https://app.slack.com/client/T024TUMLZ/CSQ8T0VS5).
 - [Kanban board](https://github.com/orgs/TYPO3BestPractices/projects/2/views/1)
 
-## Attendees (planned)
-
-- Anna
-- Eike
-- Felix
-- Hermann
-- Karsten
-- Oli
-
 ## Prepare for sprint if you would like to attend
 
 1. Check out our https://github.com/TYPO3BestPractices/tea/blob/main/CONTRIBUTING.md
@@ -28,15 +19,47 @@
 3. Ensure the extension is working.
 4. Chat up one of the [team members](https://typo3.community/contribute/teams-committees/best-practices) on TYPO3 Slack and share your GitHub username so we can invite you.
 
+## Preparation for the sprint (for the organizers)
+
+- archive the "done" column in the board
+- update the list of planned attendees according to the planning from our team calls
+- update the technical goals according to the planning from our team calls
+- remove finished tasks from the technical goals in this document
+- add new tasks to the technical goals in this document
+- clean up and prioritize the Kanban board
+
+## Attendees (planned) for the next sprint
+
+- Anna
+- Eike
+- Felix
+- Hermann
+- Karsten
+- Oli
+
 ## Kick-off huddle at 11:00 (Berlin time)
 
-11:00 (Berlin time) kick-off Huddle agenda:
+- Welcome!
+- check-in: How am I feeling?
+- introduction round (if someone new is attending)
+- organizational stuff
+  - times: 11:00-17:00, finishing huddle at 16:45
+    - Do we need to change today's times?
+  - Post on the team channel if you have a question or need help.
+  - working with reviews
+    - Post on the team channel if you need a review, and include the title and URL of the PR.
+    - Everybody is allowed to do reviews.
+    - Put the :eyes: reaction on a "need a review" post when you start a review.
+    - Put the :white_check_mark: reaction on a "need a review" when you have finished a review, and remove the :eyes: reaction.
+    - A single positive review from a team member is a enough for a merge.
+  - anything else?
+- sprint rules
+  - There are no stupid questions.
+  - We go out of our way to treat each other well.
+  - We all do our best to help each other.
+  - Ping others via chat if you have questions. That way we can focus on our work and listen to music or whatever helps each of us.
+  - Also check out our general team rules at: https://typo3.community/contribute/teams-committees/best-practices
 
-0. Preparation: Archive done column from last time
-1. welcome!
-2. times: 11:00 – 17:00 (Berlin time)
-3. introduction round, and check-in: How am I feeling?
-4. organizational stuff
 5. sprint rules and roles
 6. explain board, huddle
 7. explain sprint goals, and who will work on what today?
@@ -61,15 +84,6 @@ Feedback:
 - consistently use Berlin time and 24-hour time format (as UTC tends to confuse people)
 - prepare the sprint goals (this page) before the sprint
 - mark in Slack (with eyes) if someone starts a review
-
-## Rules
-
-* There are no stupid questions.
-* We go out of our way to treat each other well.
-* We all do our best to help each other.
-* Ping others via chat if you have questions. That way we can focus on our work and listen to music or whatever helps each of us.
-
-Also check out our general team rules at: https://typo3.community/contribute/teams-committees/best-practices
 
 ## Sprint goals
 
