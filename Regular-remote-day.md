@@ -78,6 +78,7 @@ Also check out our general team rules at: https://typo3.community/contribute/tea
 
 ### Technical goals
 
+- [ ] Release version 4.1.0 (Oli)
 - [ ] extend BE module + functional tests
   - [ ] [Use the page tree in the BE module](https://github.com/TYPO3BestPractices/tea/issues/2075)
   - [ ] [Add a fulltext search to backend module](https://github.com/TYPO3BestPractices/tea/issues/2039)
