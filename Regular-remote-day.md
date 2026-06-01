@@ -112,14 +112,17 @@ We do the kick-off call as a Slack huddle in the [Team Channel on typo3.slack.co
 
 ## :video_camera: Closing call call at 16:56 (Berlin time)
 
-- Celebrate the "done" column [on the Kanban board](https://github.com/orgs/TYPO3BestPractices/projects/2/views/1)
+- :partying_face: Celebrate the "done" column [on the Kanban board](https://github.com/orgs/TYPO3BestPractices/projects/2/views/1)
   https://github.com/TYPO3BestPractices/tea/commits/main?since=2026-02-02&until=2026-02-02
-- Review round: What do you have to celebrate, which overall goals did you reach, which suggestions do you have for next time?
-- Planning: next sprint
+- :speech_balloon: Review round:
+  - What do I have to celebrate?
+  - Which overall goals did I reach today?
+  - Which suggestions and wishes do I have for the next sprints?
+- :calendar: Planning: next sprint
   - date: 2026-07-06
   - Who will be there?
-- Checkout round: How am I feeling?
+- :heart: Checkout round: How am I feeling?
 
-Feedback items and learnings:
+:speech_balloon: Feedback items and learnings from today:
 
 - …
