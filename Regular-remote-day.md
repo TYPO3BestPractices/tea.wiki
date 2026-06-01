@@ -49,17 +49,6 @@ We do the kick-off call as a Slack huddle in the [Team Channel on typo3.slack.co
 - :wave: Welcome!
 - :heart: check-in: How am I feeling?
 - :name_badge: introduction round (if someone new is attending)
-- :clipboard: organizational stuff
-  - times: 11:00-17:00, finishing huddle at 16:45
-    - Do we need to change today's times?
-  - Post on the team channel if you have a question or need help.
-  - working with reviews
-    - Post on the team channel if you need a review, and include the title and URL of the PR.
-    - Everybody is allowed to do reviews.
-    - Put the :eyes: reaction on a "need a review" post when you start a review.
-    - Put the :white_check_mark: reaction on a "need a review" when you have finished a review, and remove the :eyes: reaction.
-    - A single positive review from a team member is a enough for a merge.
-  - anything else?
 - :bookmark_tabs: sprint rules
   - There are no stupid questions.
   - We go out of our way to treat each other well.
@@ -74,9 +63,22 @@ We do the kick-off call as a Slack huddle in the [Team Channel on typo3.slack.co
     - :octocat: reviewer/merger: review and merge PRs
     - :angel: supporter: help and support people
     - :musical_score: process builder: facilitate the process and organize the sprint
+- :clipboard: organizational stuff
+  - times: 11:00-17:00, finishing huddle at 16:45
+    - Do we need to change today's times?
+  - Post on the team channel if you have a question or need help.
+  - working with reviews
+    - Post on the team channel if you need a review, and include the title and URL of the PR.
+    - Everybody is allowed to do reviews.
+    - Put the :eyes: reaction on a "need a review" post when you start a review.
+    - Put the :white_check_mark: reaction on a "need a review" when you have finished a review, and remove the :eyes: reaction.
+    - A single positive review from a team member is a enough for a merge.
+  - calls/huddles
+    - We use huddles in the **team channel** for the kick-off and closing calls.
+    - We use individual huddles for pair programming, for helping someone etc.
+  - anything else?
+- :checkered_flag: Sprint goals
 
-
-6. explain board, huddle
 7. explain sprint goals, and who will work on what today?
 8. What do I need that the sprint will be awesome for me?
 9. Who would be willing to write a (short) report for [news.typo3.com](https://news.typo3.com/)?
