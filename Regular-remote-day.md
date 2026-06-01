@@ -1,4 +1,6 @@
-# :calendar: Date and time, Kanban board
+# TYPO3 Best Practices monthly remote sprint
+
+## :calendar: Date and time, Kanban board
 
 - Date:
   - first Monday of each month
