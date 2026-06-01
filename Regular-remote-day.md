@@ -47,7 +47,7 @@
 We do the kick-off call as a Slack huddle in the [Team Channel on typo3.slack.com](https://app.slack.com/client/T024TUMLZ/CSQ8T0VS5).
 
 - :wave: Welcome!
-- :heart: check-in: How am I feeling?
+- :heart: check-in round: How am I feeling?
 - :name_badge: introduction round (if someone new is attending)
 - :bookmark_tabs: sprint rules
   - There are no stupid questions.
@@ -64,7 +64,7 @@ We do the kick-off call as a Slack huddle in the [Team Channel on typo3.slack.co
     - :angel: supporter: help and support people
     - :musical_score: process builder: facilitate the process and organize the sprint
 - :clipboard: organizational stuff
-  - times: 11:00-17:00, finishing huddle at 16:45
+  - times: 11:00-17:00, closing huddle at 16:45
     - Do we need to change today's times?
   - Post on the team channel if you have a question or need help.
   - working with reviews
@@ -86,15 +86,14 @@ We do the kick-off call as a Slack huddle in the [Team Channel on typo3.slack.co
   - technical goals
     - [ ] Release version 4.1.0 (Oli)
     - [ ] extend BE module + functional tests
-      - [ ] [Use the page tree in the BE module](https://github.com/TYPO3BestPractices/tea/issues/2075)
+      - [ ] [Use the page tree in the BE module](https://github.com/TYPO3BestPractices/tea/issues/2075) (Hermann, Felix)
       - [ ] [Add a fulltext search to backend module](https://github.com/TYPO3BestPractices/tea/issues/2039)
       - [ ] [Add a delete button to each tea within the backend module](https://github.com/TYPO3BestPractices/tea/issues/2038)
     - [ ] More CI love
-      - [ ] [Run all unit and functional tests in the scheduled weekly run](https://github.com/TYPO3BestPractices/tea/issues/1848)
-      - [ ] [Split the PHPStan jobs](https://github.com/TYPO3BestPractices/tea/issues/1827)
+      - [ ] [Run all unit and functional tests in the scheduled weekly run](https://github.com/TYPO3BestPractices/tea/issues/1848) (Oli)
+      - [ ] [Split the PHPStan jobs](https://github.com/TYPO3BestPractices/tea/issues/1827) (Eike)
       - [ ] [Harden our GitHub workflows](https://github.com/TYPO3BestPractices/tea/issues/2132)
     - [ ] `runTest.sh` work
-      - [ ] [Allow TTY/non-interactive detection in runTests.sh](https://github.com/TYPO3BestPractices/tea/issues/2142)
       - [ ] [Move the checking and fixing functions into reusable Bash functions](https://github.com/TYPO3BestPractices/tea/issues/2009) (Anna)
       - [ ] [Unify and streamline the `runTest.sh` commands](https://github.com/TYPO3BestPractices/tea/issues/2052)
       - [ ] [Unit and functional tests cannot determine the entry script after `composer check:composer:psr-verify`](https://github.com/TYPO3BestPractices/tea/issues/1948)
@@ -106,42 +105,21 @@ We do the kick-off call as a Slack huddle in the [Team Channel on typo3.slack.co
     - [ ] add more tests
       - [ ] [Add length validation for the model fields](https://github.com/TYPO3BestPractices/tea/issues/458) (Hermann)
       - [ ] Add a view helper and functional tests for it
-- Who will work on which task today first?
+- Planning round: Who start with which task(s) today?
+- Short round: What do I need that the sprint will be awesome for me?
+- Planning: Who would be willing to write a (short) report for [news.typo3.com](https://news.typo3.com/)?
+- Create photo (screenshot of huddle) from all participants. Participants can leave the huddle or turn off camera if they prefer not to be on the photo as real human but with their avatar or not at all).
 
-8. What do I need that the sprint will be awesome for me?
-9. Who would be willing to write a (short) report for [news.typo3.com](https://news.typo3.com/)?
-10. Create photo (screenshot of huddle) from all participants. Participants can leave the huddle or turn off camera if they prefer not to be on the photo as real human but with their avatar or not at all).
-11. Notify channel that we will skip today's team call, if there would be one.
+## :video_camera: Closing call call at 16:56 (Berlin time)
 
-16:45 finishing huddle (MESZ) agenda:
+- Celebrate the "done" column [on the Kanban board](https://github.com/orgs/TYPO3BestPractices/projects/2/views/1)
+  https://github.com/TYPO3BestPractices/tea/commits/main?since=2026-02-02&until=2026-02-02
+- Review round: What do you have to celebrate, which overall goals did you reach, which suggestions do you have for next time?
+- Planning: next sprint
+  - date: 2026-07-06
+  - Who will be there?
+- Checkout round: How am I feeling?
 
-1. Party, e.g. number of commits and tasks done today.  
-   `git fetch; git log --format=format:"%h %an %s" 6259f94..origin/main | grep -v dependabot`  
-   https://github.com/TYPO3BestPractices/tea/commits/main?since=2026-02-02&until=2026-02-02
-2. Everyone: What do you have to celebrate, which overall goals did you reach, suggestions for next time?
-3. Mention upcoming sprint date and focus (if decided yet).
-4. Who will attend our next sprint?
-5. Mention next team call on Slack (https://notes.typo3.org/JKT4Cr6tSZehjq0Nu8o65g#).
-6. Checkout: How am I feeling?
-
-Feedback:
-
-- consistently use Berlin time and 24-hour time format (as UTC tends to confuse people)
-- prepare the sprint goals (this page) before the sprint
-- mark in Slack (with eyes) if someone starts a review
-
-## Sprint goals
-
-### Technical goals
-
-## Attendees and contributors
-
-- …
-
-### First-time contributors
-
-- 
-
-## Learnings
+Feedback items and learnings:
 
 - …
