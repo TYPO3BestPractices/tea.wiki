@@ -1,20 +1,23 @@
-### We meet on the first Monday each month from 11 am Europe/Berlin to 5 pm Europe/Berlin on Slack for remote contribution day. 
+# Date and time, Kanban board
 
-[Team Channel on typo3.slack.com](https://app.slack.com/client/T024TUMLZ/CSQ8T0VS5)  
-[Kanban board](https://github.com/orgs/TYPO3BestPractices/projects/2/views/1)
+- Date: the first Monday of each month
+- next:
+  - 2026-06-01
+  - 2026-07-06
+- Time: 11:00-17:00 (Berlin time)
+- We start with a huddle in the [Team Channel on typo3.slack.com](https://app.slack.com/client/T024TUMLZ/CSQ8T0VS5).
+- [Kanban board](https://github.com/orgs/TYPO3BestPractices/projects/2/views/1)
 
-## Next remote day: 2026-06-01 11:00
-
-Planned attendees so far:
+## Attendees (planned)
 
 - Anna
-- Daniel?
 - Eike
 - Felix
-- Heiko?
 - Hermann
 - Karsten
 - Oli
+
+## Kick-off huddle at 11:00 (Berlin time)
 
 11:00 (Berlin time) kick-off Huddle agenda:
 
