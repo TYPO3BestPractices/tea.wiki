@@ -64,26 +64,26 @@ We do the kick-off call as a Slack huddle in the [Team Channel on typo3.slack.co
     - :angel: supporter: help and support people
     - :musical_score: process builder: facilitate the process and organize the sprint
 - :clipboard: organizational stuff
-  - times: 11:00-17:00, closing huddle at 16:45
+  - :clock1: times: 11:00-17:00, closing huddle at 16:45
     - Do we need to change today's times?
-  - Post on the team channel if you have a question or need help.
-  - working with reviews
+  - :keyboard: Post on the team channel if you have a question or need help.
+  - :eyes: working with reviews
     - Post on the team channel if you need a review, and include the title and URL of the PR.
     - Everybody is allowed to do reviews.
     - Put the :eyes: reaction on a "need a review" post when you start a review.
     - Put the :white_check_mark: reaction on a "need a review" when you have finished a review, and remove the :eyes: reaction.
     - A single positive review from a team member is a enough for a merge.
-  - calls/huddles
+  - :telephone_receiver: calls/huddles
     - We use huddles in the **team channel** for the kick-off and closing calls.
     - We use individual huddles for pair programming, for helping someone etc.
-  - anything else?
+  - :grey_question: anything else?
 - :checkered_flag: Sprint goals
-  - overall goals
+  - :telescope: overall goals
     - have a good time
     - learn new things
     - find out if you'd like to join the Best Practices team
     - contribute towards the technical goals
-  - technical goals
+  - :wrench: technical goals
     - [ ] Release version 4.1.0 (Oli)
     - [ ] extend BE module + functional tests
       - [ ] [Use the page tree in the BE module](https://github.com/TYPO3BestPractices/tea/issues/2075) (Hermann, Felix)
@@ -105,10 +105,10 @@ We do the kick-off call as a Slack huddle in the [Team Channel on typo3.slack.co
     - [ ] add more tests
       - [ ] [Add length validation for the model fields](https://github.com/TYPO3BestPractices/tea/issues/458) (Hermann)
       - [ ] Add a view helper and functional tests for it
-- Planning round: Who start with which task(s) today?
-- Short round: What do I need that the sprint will be awesome for me?
-- Planning: Who would be willing to write a (short) report for [news.typo3.com](https://news.typo3.com/)?
-- Create photo (screenshot of huddle) from all participants. Participants can leave the huddle or turn off camera if they prefer not to be on the photo as real human but with their avatar or not at all).
+- :clipboard: Planning round: Who start with which task(s) today?
+- :heart_eyes: Short round: What do I need that the sprint will be awesome for me?
+- :newspaper: Planning: Who would be willing to write a (short) report for [news.typo3.com](https://news.typo3.com/)?
+- :camera_flash: Create photo (screenshot of huddle) from all participants. Participants can leave the huddle or turn off camera if they prefer not to be on the photo as real human but with their avatar or not at all).
 
 ## :video_camera: Closing call call at 16:56 (Berlin time)
 
