@@ -78,8 +78,36 @@ We do the kick-off call as a Slack huddle in the [Team Channel on typo3.slack.co
     - We use individual huddles for pair programming, for helping someone etc.
   - anything else?
 - :checkered_flag: Sprint goals
+  - overall goals
+    - have a good time
+    - learn new things
+    - find out if you'd like to join the Best Practices team
+    - contribute towards the technical goals
+  - technical goals
+    - [ ] Release version 4.1.0 (Oli)
+    - [ ] extend BE module + functional tests
+      - [ ] [Use the page tree in the BE module](https://github.com/TYPO3BestPractices/tea/issues/2075)
+      - [ ] [Add a fulltext search to backend module](https://github.com/TYPO3BestPractices/tea/issues/2039)
+      - [ ] [Add a delete button to each tea within the backend module](https://github.com/TYPO3BestPractices/tea/issues/2038)
+    - [ ] More CI love
+      - [ ] [Run all unit and functional tests in the scheduled weekly run](https://github.com/TYPO3BestPractices/tea/issues/1848)
+      - [ ] [Split the PHPStan jobs](https://github.com/TYPO3BestPractices/tea/issues/1827)
+      - [ ] [Harden our GitHub workflows](https://github.com/TYPO3BestPractices/tea/issues/2132)
+    - [ ] `runTest.sh` work
+      - [ ] [Allow TTY/non-interactive detection in runTests.sh](https://github.com/TYPO3BestPractices/tea/issues/2142)
+      - [ ] [Move the checking and fixing functions into reusable Bash functions](https://github.com/TYPO3BestPractices/tea/issues/2009) (Anna)
+      - [ ] [Unify and streamline the `runTest.sh` commands](https://github.com/TYPO3BestPractices/tea/issues/2052)
+      - [ ] [Unit and functional tests cannot determine the entry script after `composer check:composer:psr-verify`](https://github.com/TYPO3BestPractices/tea/issues/1948)
+      - [ ] [Switch the code coverage collection on GitHubActions to use `runTests.sh`](https://github.com/TYPO3BestPractices/tea/issues/1802) (Stefan)
+      - [ ] [Migrate from composer scripts to `runTests.sh`](https://github.com/TYPO3BestPractices/tea/issues/1750) (meta-issue) (Karsten)
+      - [ ] [issues tagged `runTests.sh`](https://github.com/TYPO3BestPractices/tea/issues?q=is%3Aissue%20state%3Aopen%20label%3ArunTests.sh)
+    - [ ] improve the documentation
+      - [ ] [issues tagged "documentation"](https://github.com/TYPO3BestPractices/tea/labels/documentation)
+    - [ ] add more tests
+      - [ ] [Add length validation for the model fields](https://github.com/TYPO3BestPractices/tea/issues/458) (Hermann)
+      - [ ] Add a view helper and functional tests for it
+- Who will work on which task today first?
 
-7. explain sprint goals, and who will work on what today?
 8. What do I need that the sprint will be awesome for me?
 9. Who would be willing to write a (short) report for [news.typo3.com](https://news.typo3.com/)?
 10. Create photo (screenshot of huddle) from all participants. Participants can leave the huddle or turn off camera if they prefer not to be on the photo as real human but with their avatar or not at all).
@@ -104,34 +132,7 @@ Feedback:
 
 ## Sprint goals
 
-### Overall goals
-
-* have a good time
-* learn new things
-* find out if you'd like to join the Best Practices team
-* contribute towards the technical goals
-
 ### Technical goals
-
-- [ ] Release version 4.1.0 (Oli)
-- [ ] extend BE module + functional tests
-  - [ ] [Use the page tree in the BE module](https://github.com/TYPO3BestPractices/tea/issues/2075)
-  - [ ] [Add a fulltext search to backend module](https://github.com/TYPO3BestPractices/tea/issues/2039)
-  - [ ] [Add a delete button to each tea within the backend module](https://github.com/TYPO3BestPractices/tea/issues/2038)
-- [ ] More CI love
-  - [ ] [Run all unit and functional tests in the scheduled weekly run](https://github.com/TYPO3BestPractices/tea/issues/1848)
-  - [ ] [Split the PHPStan jobs](https://github.com/TYPO3BestPractices/tea/issues/1827)
-  - [ ] [Harden our GitHub workflows](https://github.com/TYPO3BestPractices/tea/issues/2132)
-- [ ] `runTest.sh` work
-  - [ ] [Allow TTY/non-interactive detection in runTests.sh](https://github.com/TYPO3BestPractices/tea/issues/2142)
-  - [ ] [Move the checking and fixing functions into reusable Bash functions](https://github.com/TYPO3BestPractices/tea/issues/2009) (Anna)
-  - [ ] [Unify and streamline the `runTest.sh` commands](https://github.com/TYPO3BestPractices/tea/issues/2052)
-  - [ ] [Unit and functional tests cannot determine the entry script after `composer check:composer:psr-verify`](https://github.com/TYPO3BestPractices/tea/issues/1948)
-  - [ ] [Switch the code coverage collection on GitHubActions to use `runTests.sh`](https://github.com/TYPO3BestPractices/tea/issues/1802) (Stefan)
-  - [ ] [Migrate from composer scripts to `runTests.sh`](https://github.com/TYPO3BestPractices/tea/issues/1750) (meta-issue) (Karsten)
-  - [ ] [issues tagged `runTests.sh`](https://github.com/TYPO3BestPractices/tea/issues?q=is%3Aissue%20state%3Aopen%20label%3ArunTests.sh)
-- [ ] improve the documentation
-  - [ ] [issues tagged "documentation"](https://github.com/TYPO3BestPractices/tea/labels/documentation)  
 
 ## Attendees and contributors
 
