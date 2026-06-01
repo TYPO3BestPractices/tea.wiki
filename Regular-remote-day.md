@@ -7,7 +7,7 @@
   - next:
     - 2026-06-01
     - 2026-07-06
-- Time: 11:00-17:00 (Berlin time)
+- Times: 11:00-17:00 (Berlin time)
 
 ## :telephone_receiver: Communication channels
 
@@ -64,7 +64,7 @@ We do the kick-off call as a Slack huddle in the [Team Channel on typo3.slack.co
     - :angel: supporter: help and support people
     - :musical_score: process builder: facilitate the process and organize the sprint
 - :clipboard: organizational stuff
-  - :clock1: times: 11:00-17:00, closing huddle at 16:45
+  - :clock1: times: 11:00-17:00, closing call at 16:40
     - Do we need to change today's times?
   - :keyboard: Post on the team channel if you have a question or need help.
   - :eyes: working with reviews
@@ -110,7 +110,7 @@ We do the kick-off call as a Slack huddle in the [Team Channel on typo3.slack.co
 - :newspaper: Planning: Who would be willing to write a (short) report for [news.typo3.com](https://news.typo3.com/)?
 - :camera_flash: Create photo (screenshot of huddle) from all participants. Participants can leave the huddle or turn off camera if they prefer not to be on the photo as real human but with their avatar or not at all).
 
-## :video_camera: Closing call call at 16:45 (Berlin time)
+## :video_camera: Closing call call at 16:40 (Berlin time)
 
 - :partying_face: Celebrate the "done" column [on the Kanban board](https://github.com/orgs/TYPO3BestPractices/projects/2/views/1)
 - :speech_balloon: Sprint review round:
