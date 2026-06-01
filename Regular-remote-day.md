@@ -53,7 +53,7 @@ Feedback:
 1. Check out our https://github.com/TYPO3BestPractices/tea/blob/main/CONTRIBUTING.md
 2. Please install ext:tea https://github.com/TYPO3BestPractices/tea/  
    You can use the introduction package as a TYPO3 base, or use https://github.com/oliverklee/TYPO3-testing-distribution.  
-   Feel free to use ddev for local development: https://ddev.readthedocs.io/en/stable/
+   Feel free to use ddev for local development: https://ddev.readthedocs.io/en/stable/  
    More on setting up the local dev environment: https://docs.typo3.org/p/ttn/tea/4.0/en-us/Environment.html
 3. Ensure the extension is working.
 4. Please share your GitHub username, so we can invite you.
