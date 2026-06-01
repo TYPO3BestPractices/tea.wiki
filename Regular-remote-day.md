@@ -14,7 +14,7 @@
 - We use the [Team Channel on typo3.slack.com](https://app.slack.com/client/T024TUMLZ/CSQ8T0VS5) for chat and group calls/huddles.
 - [Kanban board](https://github.com/orgs/TYPO3BestPractices/projects/2/views/1)
 
-## :clipboard: Prepare for sprint if you would like to attend
+## :clipboard: Preparation of the sprint (for new attendees)
 
 1. Check out our https://github.com/TYPO3BestPractices/tea/blob/main/CONTRIBUTING.md
 2. Please install ext:tea https://github.com/TYPO3BestPractices/tea/  
