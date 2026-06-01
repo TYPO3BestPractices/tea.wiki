@@ -110,7 +110,7 @@ We do the kick-off call as a Slack huddle in the [Team Channel on typo3.slack.co
 - :newspaper: Planning: Who would be willing to write a (short) report for [news.typo3.com](https://news.typo3.com/)?
 - :camera_flash: Create photo (screenshot of huddle) from all participants. Participants can leave the huddle or turn off camera if they prefer not to be on the photo as real human but with their avatar or not at all).
 
-## :video_camera: Closing call call at 16:56 (Berlin time)
+## :video_camera: Closing call call at 16:45 (Berlin time)
 
 - :partying_face: Celebrate the "done" column [on the Kanban board](https://github.com/orgs/TYPO3BestPractices/projects/2/views/1)
 - :speech_balloon: Sprint review round:
