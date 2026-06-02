@@ -36,6 +36,8 @@
 
 ## :construction_worker: Attendees (planned)
 
+For the July 2026 sprint:
+
 - Anna
 - Eike
 - Felix?
