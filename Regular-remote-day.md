@@ -7,6 +7,7 @@
   - next:
     - **2026-07-06**
     - 2026-08-03
+    - 2026-09-07
 - Times: 11:00-17:00 (Berlin time)
 
 ## :telephone_receiver: Communication channels
