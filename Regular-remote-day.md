@@ -5,8 +5,8 @@
 - Date:
   - first Monday of each month
   - next:
-    - 2026-06-01
-    - 2026-07-06
+    - **2026-07-06**
+    - 2026-08-03
 - Times: 11:00-17:00 (Berlin time)
 
 ## :telephone_receiver: Communication channels
@@ -33,11 +33,11 @@
 - add new tasks to the technical goals in this document
 - clean up and prioritize the Kanban board
 
-## :construction_worker: Attendees (planned) for the next sprint
+## :construction_worker: Attendees (planned)
 
 - Anna
 - Eike
-- Felix
+- Felix?
 - Hermann
 - Karsten
 - Oli
@@ -120,12 +120,7 @@ We do the kick-off call as a Slack huddle in the [Team Channel on typo3.slack.co
 - :calendar: Planning: next sprint
   - date: 2026-07-06
   - Who will be there?
-    - Hermann
-    - Oli
-    - Eike
-    - Anna
-    - Felix?
-    - Karsten
+    - …
 - :heart: Checkout round: How am I feeling?
 
 :speech_balloon: Feedback items and learnings from today:
