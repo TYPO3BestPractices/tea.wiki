@@ -64,7 +64,7 @@ We do the kick-off call as a Slack huddle in the [Team Channel on typo3.slack.co
     - :angel: supporter: help and support people
     - :musical_score: process builder: facilitate the process and organize the sprint
 - :clipboard: organizational stuff
-  - :clock1: times: 11:00-17:00, closing call at 16:40
+  - :clock1: times: 11:00-17:00, closing call at **16:40**
     - Do we need to change today's times?
   - :keyboard: Post on the team channel if you have a question or need help.
   - :eyes: working with reviews
