@@ -104,7 +104,7 @@ We do the kick-off call as a Slack huddle in the [Team Channel on typo3.slack.co
       - [ ] [issues tagged "documentation"](https://github.com/TYPO3BestPractices/tea/labels/documentation)
     - [ ] add more tests
       - [ ] [Add length validation for the model fields](https://github.com/TYPO3BestPractices/tea/issues/458) (Hermann)
-      - [ ] Add a view helper and functional tests for it
+      - [ ] [Add a Fluid view helper and write a functional test for it](https://github.com/TYPO3BestPractices/tea/issues/2168)
 - :clipboard: Planning round: Who start with which task(s) today?
 - :heart_eyes: Short round: What do I need that the sprint will be awesome for me?
 - :newspaper: Planning: Who would be willing to write a (short) report for [news.typo3.com](https://news.typo3.com/)?
