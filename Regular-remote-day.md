@@ -95,6 +95,7 @@ We do the kick-off call as a Slack huddle in the [Team Channel on typo3.slack.co
       - [ ] [Harden our GitHub workflows](https://github.com/TYPO3BestPractices/tea/issues/2132)
     - [ ] `runTest.sh` work
       - [ ] [Move the checking and fixing functions into reusable Bash functions](https://github.com/TYPO3BestPractices/tea/issues/2009) (Anna)
+      - [ ] [Rework the `composerNormalize` command in `runTests.sh`](https://github.com/TYPO3BestPractices/tea/issues/2169)
       - [ ] [Unify and streamline the `runTest.sh` commands](https://github.com/TYPO3BestPractices/tea/issues/2052)
       - [ ] [Unit and functional tests cannot determine the entry script after `composer check:composer:psr-verify`](https://github.com/TYPO3BestPractices/tea/issues/1948)
       - [ ] [Switch the code coverage collection on GitHubActions to use `runTests.sh`](https://github.com/TYPO3BestPractices/tea/issues/1802) (Stefan)
