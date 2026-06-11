@@ -97,6 +97,7 @@ We do the kick-off call as a Slack huddle in the [Team Channel on typo3.slack.co
       - [ ] [Split the PHPStan jobs](https://github.com/TYPO3BestPractices/tea/issues/1827) (Eike)
       - [ ] [Harden our GitHub workflows](https://github.com/TYPO3BestPractices/tea/issues/2132)
     - [ ] `runTest.sh` work
+      - [ ] [Update to render-guides 0.39.1](https://github.com/TYPO3BestPractices/tea/issues/2177)
       - [ ] [Move the checking and fixing functions into reusable Bash functions](https://github.com/TYPO3BestPractices/tea/issues/2009) (Anna)
       - [ ] [Rework the `composerNormalize` command in `runTests.sh`](https://github.com/TYPO3BestPractices/tea/issues/2169)
       - [ ] [Unify and streamline the `runTest.sh` commands](https://github.com/TYPO3BestPractices/tea/issues/2052)
