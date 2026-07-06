@@ -136,3 +136,4 @@ We do the kick-off call as a Slack huddle in the [Team Channel on typo3.slack.co
 - Assign those tasks for the next sprint in the closing call:
   - facilitation
   - prepare the board and wiki page
+- write the news article soon so you still remember things :-)
