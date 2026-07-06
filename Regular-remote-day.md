@@ -40,9 +40,7 @@ For the July 2026 sprint:
 
 - Anna
 - Eike
-- Felix?
 - Hermann
-- Karsten
 - Oli
 
 ## :video_camera: Kick-off call at 11:00 (Berlin time)
