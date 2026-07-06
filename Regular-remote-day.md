@@ -40,7 +40,6 @@ For the July 2026 sprint:
 
 - Anna
 - Eike
-- Hermann
 - Oli
 
 ## :video_camera: Kick-off call at 11:00 (Berlin time)
@@ -85,17 +84,17 @@ We do the kick-off call as a Slack huddle in the [Team Channel on typo3.slack.co
     - find out if you'd like to join the Best Practices team
     - contribute towards the technical goals
   - :wrench: technical goals
-    - [ ] Release version 4.1.0 (Oli)
+    - [x] Release version 4.1.0 (Oli)
     - [ ] extend BE module + functional tests
       - [ ] [Use the page tree in the BE module](https://github.com/TYPO3BestPractices/tea/issues/2075) (Hermann, Felix)
       - [ ] [Add a fulltext search to backend module](https://github.com/TYPO3BestPractices/tea/issues/2039)
       - [ ] [Add a delete button to each tea within the backend module](https://github.com/TYPO3BestPractices/tea/issues/2038)
     - [ ] More CI love
       - [ ] [Run all unit and functional tests in the scheduled weekly run](https://github.com/TYPO3BestPractices/tea/issues/1848) (Oli)
-      - [ ] [Split the PHPStan jobs](https://github.com/TYPO3BestPractices/tea/issues/1827) (Eike)
+      - [x] [Split the PHPStan jobs](https://github.com/TYPO3BestPractices/tea/issues/1827) (Eike)
       - [ ] [Harden our GitHub workflows](https://github.com/TYPO3BestPractices/tea/issues/2132)
     - [ ] `runTest.sh` work
-      - [ ] [Update to render-guides 0.39.1](https://github.com/TYPO3BestPractices/tea/issues/2177) (Oli)
+      - [x] [Update to render-guides 0.39.1](https://github.com/TYPO3BestPractices/tea/issues/2177) (Oli)
       - [ ] [Move the checking and fixing functions into reusable Bash functions](https://github.com/TYPO3BestPractices/tea/issues/2009) (Anna)
       - [ ] [Rework the `composerNormalize` command in `runTests.sh`](https://github.com/TYPO3BestPractices/tea/issues/2169)
       - [ ] [Unify and streamline the `runTest.sh` commands](https://github.com/TYPO3BestPractices/tea/issues/2052)
@@ -106,7 +105,7 @@ We do the kick-off call as a Slack huddle in the [Team Channel on typo3.slack.co
     - [ ] improve the documentation
       - [ ] [issues tagged "documentation"](https://github.com/TYPO3BestPractices/tea/labels/documentation)
     - [ ] add more tests
-      - [ ] [Add length validation for the model fields](https://github.com/TYPO3BestPractices/tea/issues/458) (Hermann)
+      - [x] [Add length validation for the model fields](https://github.com/TYPO3BestPractices/tea/issues/458) (Hermann)
       - [ ] [Add a Fluid view helper and write a functional test for it](https://github.com/TYPO3BestPractices/tea/issues/2168)
     - [ ] 5.0: drop support for TYPO3 12LTS + PHP 8.1, add support for TYPO3 14LTS
 - :clipboard: Planning round: Who start with which task(s) today?
