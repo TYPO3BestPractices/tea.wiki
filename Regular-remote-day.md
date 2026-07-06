@@ -5,9 +5,9 @@
 - Date:
   - first Monday of each month
   - next:
-    - **2026-07-06**
-    - 2026-08-03
+    - **2026-08-03**
     - 2026-09-07
+    - 2026-10-05
 - Times: 11:00-17:00 (Berlin time)
 
 ## :telephone_receiver: Communication channels
@@ -126,9 +126,13 @@ We do the kick-off call as a Slack huddle in the [Team Channel on typo3.slack.co
     - Anna
     - Oli
   - Who will prepare the Board and the wiki page?
+    - Eike
   - Who will be the facilitator?
+    - Oli
 - :heart: Checkout round: How am I feeling?
 
 :speech_balloon: Feedback items and learnings from today:
 
-- …
+- Assign those tasks for the next sprint in the closing call:
+  - facilitation
+  - prepare the board and wiki page
