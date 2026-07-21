@@ -40,6 +40,7 @@ For the July 2026 sprint:
 
 - Anna
 - Eike
+- Heiko (starting at 12:00)
 - Oli
 
 ## :video_camera: Kick-off call at 11:00 (Berlin time)
