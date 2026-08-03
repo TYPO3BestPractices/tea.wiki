@@ -8,6 +8,7 @@
     - **2026-08-03**
     - 2026-09-07
     - 2026-10-05
+    - 2026-11-02
 - Times: 11:00-17:00 (Berlin time)
 
 ## :telephone_receiver: Communication channels
@@ -39,8 +40,8 @@
 For the July 2026 sprint:
 
 - Anna
-- Eike
 - Heiko (starting at 12:00)
+- Karten
 - Oli
 
 ## :video_camera: Kick-off call at 11:00 (Berlin time)
