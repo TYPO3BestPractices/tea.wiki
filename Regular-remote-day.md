@@ -92,12 +92,12 @@ We do the kick-off call as a Slack huddle in the [Team Channel on typo3.slack.co
       - [ ] [Add a delete button to each tea within the backend module](https://github.com/TYPO3BestPractices/tea/issues/2038)
     - [ ] More CI love
       - [ ] [Run all unit and functional tests in the scheduled weekly run](https://github.com/TYPO3BestPractices/tea/issues/1848) (Oli)
-      - [ ] [Harden our GitHub workflows](https://github.com/TYPO3BestPractices/tea/issues/2132)
+      - [ ] [Harden our GitHub workflows](https://github.com/TYPO3BestPractices/tea/issues/2132) (Karsten)
       - [x] sort out the dev dependency changes (Oli)
     - [ ] `runTest.sh` work
       - [ ] [Move the checking and fixing functions into reusable Bash functions](https://github.com/TYPO3BestPractices/tea/issues/2009) (Anna)
       - [ ] [Rework the `composerNormalize` command in `runTests.sh`](https://github.com/TYPO3BestPractices/tea/issues/2169)
-      - [ ] [Unify and streamline the `runTest.sh` commands](https://github.com/TYPO3BestPractices/tea/issues/2052)
+      - [ ] [Unify and streamline the `runTest.sh` commands](https://github.com/TYPO3BestPractices/tea/issues/2052) (Heiko)
       - [ ] [Unit and functional tests cannot determine the entry script after `composer check:composer:psr-verify`](https://github.com/TYPO3BestPractices/tea/issues/1948)
       - [ ] [Switch the code coverage collection on GitHubActions to use `runTests.sh`](https://github.com/TYPO3BestPractices/tea/issues/1802) (Stefan)
       - [ ] [Migrate from composer scripts to `runTests.sh`](https://github.com/TYPO3BestPractices/tea/issues/1750) (meta-issue) (Karsten)
