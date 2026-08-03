@@ -131,4 +131,6 @@ We do the kick-off call as a Slack huddle in the [Team Channel on typo3.slack.co
 - :heart: Checkout round: How am I feeling?
 
 :speech_balloon: Feedback items and learnings from today:
-  - create a dev container
+ - create a dev container
+ - make sure that the issues have a well-defined, limited scope
+ 
