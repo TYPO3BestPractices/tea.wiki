@@ -123,11 +123,12 @@ We do the kick-off call as a Slack huddle in the [Team Channel on typo3.slack.co
   - date: 2026-09-07
   - Who will be there?
     - Anna
+    - Heiko (hopefully)
     - Oli
   - Who will prepare the Board and the wiki page?
     - Oli
   - Who will be the facilitator?
-    - ?
+    - Heiko
 - :heart: Checkout round: How am I feeling?
 
 :speech_balloon: Feedback items and learnings from today:
