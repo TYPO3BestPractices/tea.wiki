@@ -93,7 +93,7 @@ We do the kick-off call as a Slack huddle in the [Team Channel on typo3.slack.co
     - [ ] More CI love
       - [ ] [Run all unit and functional tests in the scheduled weekly run](https://github.com/TYPO3BestPractices/tea/issues/1848) (Oli)
       - [ ] [Harden our GitHub workflows](https://github.com/TYPO3BestPractices/tea/issues/2132)
-      - [ ] sort out the dev dependency changes (Oli)
+      - [x] sort out the dev dependency changes (Oli)
     - [ ] `runTest.sh` work
       - [ ] [Move the checking and fixing functions into reusable Bash functions](https://github.com/TYPO3BestPractices/tea/issues/2009) (Anna)
       - [ ] [Rework the `composerNormalize` command in `runTests.sh`](https://github.com/TYPO3BestPractices/tea/issues/2169)
