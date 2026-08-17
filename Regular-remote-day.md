@@ -37,12 +37,13 @@
 
 ## :construction_worker: Attendees (planned)
 
-For the July 2026 sprint:
+For the September 2026 sprint:
 
 - Anna
-- Heiko (starting at 12:00)
-- Karsten
-- Oli
+- Felix?
+- Heiko? (starting from 12:00)
+- Marcel?
+- Oli (facilitator)
 
 ## :video_camera: Kick-off call at 11:00 (Berlin time)
 
@@ -120,15 +121,13 @@ We do the kick-off call as a Slack huddle in the [Team Channel on typo3.slack.co
   - Which overall goals did I reach today?
   - Which suggestions and wishes do I have for the next sprints?
 - :calendar: Planning: next sprint
-  - date: 2026-09-07
+  - date: 2026-10-05
   - Who will be there?
-    - Anna
-    - Heiko (hopefully)
-    - Oli
+    - ?
   - Who will prepare the Board and the wiki page?
-    - Oli
+    - ?
   - Who will be the facilitator?
-    - Heiko
+    - ?
 - :heart: Checkout round: How am I feeling?
 
 :speech_balloon: Feedback items and learnings from today:
