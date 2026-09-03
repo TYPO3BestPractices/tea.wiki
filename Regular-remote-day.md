@@ -40,9 +40,7 @@
 For the September 2026 sprint:
 
 - Anna
-- Felix?
-- Heiko? (starting from 12:00)
-- Marcel?
+- Marcel
 - Oli (facilitator)
 
 ## :video_camera: Kick-off call at 11:00 (Berlin time)
