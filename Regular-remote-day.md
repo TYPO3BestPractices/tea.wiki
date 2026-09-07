@@ -5,10 +5,10 @@
 - Date:
   - first Monday of each month
   - next:
-    - **2026-09-07**
-    - 2026-10-05
+    - **2026-10-05**
     - 2026-11-02
     - 2026-12-07
+    - 2027-01-04
 - Times: 11:00-17:00 (Berlin time)
 
 ## :telephone_receiver: Communication channels
@@ -37,11 +37,9 @@
 
 ## :construction_worker: Attendees (planned)
 
-For the September 2026 sprint:
-
 - Anna
-- Felix
-- Oli (facilitator)
+- Felix (facilitator)
+- Oli
 
 ## :video_camera: Kick-off call at 11:00 (Berlin time)
 
@@ -106,16 +104,10 @@ We do the kick-off call as a Slack huddle in the [Team Channel on typo3.slack.co
   - Which overall goals did I reach today?
   - Which suggestions and wishes do I have for the next sprints?
 - :calendar: Planning: next sprint
-  - date: 2026-10-05
+  - date: 2026-11-02
   - Who will be there?
-    - Oli
-    - Felix
-    - Anna
   - Who will prepare the Board and the wiki page?
-    - Oli
   - Who will be the facilitator?
-    - Felix
 - :heart: Checkout round: How am I feeling?
 
 :speech_balloon: Feedback items and learnings from today:
- - If your local setup is not working correctly, ask the group for help.
