@@ -91,9 +91,9 @@ We do the kick-off call as a Slack huddle in the [Team Channel on typo3.slack.co
     - [ ] [add more tests](https://github.com/TYPO3BestPractices/tea/issues?q=is%3Aissue%20state%3Aopen%20label%3Amore-tests%20milestone%3A%225.0.0%3A%20Drop%20support%20for%20TYPO3%2012LTS%20and%20PHP%208.1%2C%20add%20support%20for%20TYPO3%2014LTS%22)
     - [ ] [improve the documentation](https://github.com/TYPO3BestPractices/tea/issues?q=is%3Aissue%20state%3Aopen%20label%3Adocumentation%20milestone%3A%225.0.0%3A%20Drop%20support%20for%20TYPO3%2012LTS%20and%20PHP%208.1%2C%20add%20support%20for%20TYPO3%2014LTS%22)
 - :clipboard: Planning round: Who start with which task(s) today?
-  - Oli: 14LTS compatibility, then clean up the `runTests.sh` issues
-  - Anna:
-  - Marcel:
+  - Oli: 14LTS compatibility, then clean up the `runTests.sh` issues, then harden the GitHub actions
+  - Anna: functional tests for images
+  - Felix: `runTests.sh`
 - :heart_eyes: Short round: What do I need that the sprint will be awesome for me?
 - :newspaper: Planning: Who would be willing to write a (short) report for [news.typo3.com](https://news.typo3.com/)?
 - :camera_flash: Create photo (screenshot of huddle) from all participants. Participants can leave the huddle or turn off camera if they prefer not to be on the photo as real human but with their avatar or not at all).
