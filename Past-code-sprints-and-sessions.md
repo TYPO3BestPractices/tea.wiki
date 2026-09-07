@@ -6,6 +6,7 @@ Everything is in a reverse chronological order.
 
 ### Code sprints
 
+- 2026-09-07 remote
 - 2026-08-03 remote
 - 2026-07-06 remote
 - [2026-06-01 remote](https://news.typo3.com/article/best-practices-remote-code-sprint-childrens-day-2026)
