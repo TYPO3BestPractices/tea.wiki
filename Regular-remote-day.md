@@ -39,7 +39,6 @@
 
 - Anna
 - Felix (facilitator)
-- Karsten
 - Oli
 - Marcel
 
