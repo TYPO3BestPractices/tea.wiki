@@ -93,7 +93,8 @@ We do the kick-off call as a Slack huddle in the [Team Channel on typo3.slack.co
 - :clipboard: Planning round: Who start with which task(s) today?
   - Oli: 
   - Anna: 
-  - Felix: 
+  - Felix:
+  - Eike:
 - :heart_eyes: Short round: What do I need that the sprint will be awesome for me?
 - :newspaper: Planning: Who would be willing to write a (short) report for [news.typo3.com](https://news.typo3.com/)?
 - :camera_flash: Create photo (screenshot of huddle) from all participants. Participants can leave the huddle or turn off camera if they prefer not to be on the photo as real human but with their avatar or not at all).
