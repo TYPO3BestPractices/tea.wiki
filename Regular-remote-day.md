@@ -40,6 +40,7 @@
 - Anna
 - Felix (facilitator)
 - Oli
+- Eike
 - Marcel
 
 ## :video_camera: Kick-off call at 11:00 (Berlin time)
