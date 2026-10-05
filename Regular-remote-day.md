@@ -115,3 +115,4 @@ We do the kick-off call as a Slack huddle in the [Team Channel on typo3.slack.co
 - :heart: Checkout round: How am I feeling?
 
 :speech_balloon: Feedback items and learnings from today:
+  - Short introduction to a ticket/pr-workflow for github at the beginning of the next sprint to ease the work for casual github users
