@@ -105,7 +105,7 @@ We do the kick-off call as a Slack huddle in the [Team Channel on typo3.slack.co
   - To start a review:
     1. Put an :eyes: reaction on the Slack post.
     2. Move the PR to the "In Review" column.
-    3. After the review, add :heavy_check_mark: to the Slack message and remove the :eyes:.
+    3. After the review, add :white_check_mark: to the Slack message and remove the :eyes:.
     4. Then either merge the PR, or let it auto-move back to the "In Progress" column.
 - :clipboard: Planning round: Who start with which task(s) today?
   - Anna
