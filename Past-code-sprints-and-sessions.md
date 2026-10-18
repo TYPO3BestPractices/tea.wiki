@@ -19,3 +19,4 @@ Everything is in a reverse chronological order.
 ### Sessions
 
 - Webcamp Venlo: Failing in a test-driven way (Oli)
+- TYPO3Camp Berlin: Softwarequalität für öffentliche TYPO3-Extensions (Anna, Oli)
