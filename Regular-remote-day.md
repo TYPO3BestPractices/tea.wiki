@@ -37,7 +37,7 @@
 
 ## :construction_worker: Attendees (planned)
 
-- Anna
+- Anna (facilitator)
 - Felix? (needs to check with his family)
 - Heiko? (needs to confirm with his employer)
 - Karsten
