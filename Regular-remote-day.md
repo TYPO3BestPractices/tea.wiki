@@ -83,10 +83,10 @@ We do the kick-off call as a Slack huddle in the [Team Channel on typo3.slack.co
     - find out if you'd like to join the Best Practices team
     - contribute towards the technical goals
   - :wrench: technical goals
-    - [ ] [More CI love](https://github.com/TYPO3BestPractices/tea/issues?q=is%3Aissue%20state%3Aopen%20label%3Aci%20milestone%3A%225.0.0%3A%20Drop%20support%20for%20TYPO3%2012LTS%20and%20PHP%208.1%2C%20add%20support%20for%20TYPO3%2014LTS%22)
-    - [ ] [`runTest.sh` work](https://github.com/TYPO3BestPractices/tea/issues?q=is%3Aissue%20state%3Aopen%20label%3ArunTests.sh%20milestone%3A%225.0.0%3A%20Drop%20support%20for%20TYPO3%2012LTS%20and%20PHP%208.1%2C%20add%20support%20for%20TYPO3%2014LTS%22)
-    - [ ] [add more tests](https://github.com/TYPO3BestPractices/tea/issues?q=is%3Aissue%20state%3Aopen%20label%3Amore-tests%20milestone%3A%225.0.0%3A%20Drop%20support%20for%20TYPO3%2012LTS%20and%20PHP%208.1%2C%20add%20support%20for%20TYPO3%2014LTS%22)
-    - [ ] [improve the documentation](https://github.com/TYPO3BestPractices/tea/issues?q=is%3Aissue%20state%3Aopen%20label%3Adocumentation%20milestone%3A%225.0.0%3A%20Drop%20support%20for%20TYPO3%2012LTS%20and%20PHP%208.1%2C%20add%20support%20for%20TYPO3%2014LTS%22)
+    - [ ] [More CI love](https://github.com/TYPO3BestPractices/tea/issues?q=is%3Aissue%20state%3Aopen%20label%3Aci%20milestone%3A"5.1.0%3A+New+features")
+    - [ ] [`runTest.sh` work](https://github.com/TYPO3BestPractices/tea/issues?q=is%3Aissue%20state%3Aopen%20label%3ArunTests.sh%20milestone%3A"5.1.0%3A+New+features")
+    - [ ] [add more tests](https://github.com/TYPO3BestPractices/tea/issues?q=is%3Aissue%20state%3Aopen%20label%3Amore-tests%20milestone%3A"5.1.0%3A+New+features")
+    - [ ] [improve the documentation](https://github.com/TYPO3BestPractices/tea/issues?q=is%3Aissue%20state%3Aopen%20label%3Adocumentation%20milestone%3A"5.1.0%3A+New+features")
 - :guide_dog: short tour of the workflow on GitHub
   - the board and the different columns
   - the metadata of an issue
