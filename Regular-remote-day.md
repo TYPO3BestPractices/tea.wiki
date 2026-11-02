@@ -5,10 +5,10 @@
 - Date:
   - first Monday of each month
   - next:
-    - 2026-11-02
-    - 2026-12-07
+    - **2026-12-07**
     - 2027-01-04
     - 2027-02-01
+    - 2027-03-01
 - Times: 11:00-17:00 (Berlin time)
 
 ## :telephone_receiver: Communication channels
@@ -20,9 +20,9 @@
 
 1. Check out our https://github.com/TYPO3BestPractices/tea/blob/main/CONTRIBUTING.md
 2. Please install ext:tea https://github.com/TYPO3BestPractices/tea/  
-   You can use the introduction package as a TYPO3 base, or use https://github.com/oliverklee/TYPO3-testing-distribution.  
+   You can use the introduction package as a TYPO3 base, or use https://github.com/oliverklee-de/TYPO3-testing-distribution.  
    Feel free to use DDEV for local development: https://ddev.readthedocs.io/en/stable/  
-   More on setting up the local development environment: https://docs.typo3.org/p/ttn/tea/4.0/en-us/Environment.html
+   More on setting up the local development environment: https://docs.typo3.org/p/ttn/tea/5.0/en-us/Environment.html
 3. Ensure the extension is working.
 4. Chat up one of the [team members](https://typo3.community/contribute/teams-committees/best-practices) on TYPO3 Slack and share your GitHub username so we can invite you.
 
@@ -38,10 +38,10 @@
 ## :construction_worker: Attendees (planned)
 
 - Anna (facilitator)
-- Felix? (needs to check with his family)
-- Heiko? (needs to confirm with his employer)
+- Felix?
+- Heiko?
 - Karsten
-- Marcel? (needs to confirm with his employer)
+- Marcel?
 - Oli
 
 ## :video_camera: Kick-off call at 11:00 (Berlin time)
@@ -66,7 +66,7 @@ We do the kick-off call as a Slack huddle in the [Team Channel on typo3.slack.co
     - :angel: supporter: help and support people
     - :musical_score: process builder: facilitate the process and organize the sprint
 - :clipboard: organizational stuff
-  - :clock1: times: 11:00-17:00, closing call at **16:40** (today 15:50)
+  - :clock1: times: 11:00-17:00, closing call at **16:40**
     - Do we need to change today's times?
   - :keyboard: Post on the team channel if you have a question or need help.
   - :eyes: working with reviews
@@ -83,7 +83,6 @@ We do the kick-off call as a Slack huddle in the [Team Channel on typo3.slack.co
     - find out if you'd like to join the Best Practices team
     - contribute towards the technical goals
   - :wrench: technical goals
-    - [ ] [add support for TYPO3 14LTS](https://github.com/TYPO3BestPractices/tea/issues/2253) (Oli)
     - [ ] [More CI love](https://github.com/TYPO3BestPractices/tea/issues?q=is%3Aissue%20state%3Aopen%20label%3Aci%20milestone%3A%225.0.0%3A%20Drop%20support%20for%20TYPO3%2012LTS%20and%20PHP%208.1%2C%20add%20support%20for%20TYPO3%2014LTS%22)
     - [ ] [`runTest.sh` work](https://github.com/TYPO3BestPractices/tea/issues?q=is%3Aissue%20state%3Aopen%20label%3ArunTests.sh%20milestone%3A%225.0.0%3A%20Drop%20support%20for%20TYPO3%2012LTS%20and%20PHP%208.1%2C%20add%20support%20for%20TYPO3%2014LTS%22)
     - [ ] [add more tests](https://github.com/TYPO3BestPractices/tea/issues?q=is%3Aissue%20state%3Aopen%20label%3Amore-tests%20milestone%3A%225.0.0%3A%20Drop%20support%20for%20TYPO3%2012LTS%20and%20PHP%208.1%2C%20add%20support%20for%20TYPO3%2014LTS%22)
@@ -126,10 +125,10 @@ We do the kick-off call as a Slack huddle in the [Team Channel on typo3.slack.co
   - Which overall goals did I reach today?
   - Which suggestions and wishes do I have for the next sprints?
 - :calendar: Planning: next sprint
-  - date: 2026-12-07
-  - Who will be there? Anna, Karsten, Oli
-  - Who will prepare the Board and the wiki page? Oli
-  - Who will be the facilitator? Anna
+  - date: 2027-01-04
+  - Who will be there?
+  - Who will prepare the Board and the wiki page?
+  - Who will be the facilitator?
 - :heart: Checkout round: How am I feeling?
 
 :speech_balloon: Feedback items and learnings from today:
