@@ -127,9 +127,9 @@ We do the kick-off call as a Slack huddle in the [Team Channel on typo3.slack.co
   - Which suggestions and wishes do I have for the next sprints?
 - :calendar: Planning: next sprint
   - date: 2026-12-07
-  - Who will be there?
-  - Who will prepare the Board and the wiki page?
-  - Who will be the facilitator?
+  - Who will be there? Anna, Karsten, Oli
+  - Who will prepare the Board and the wiki page? Oli
+  - Who will be the facilitator? Anna
 - :heart: Checkout round: How am I feeling?
 
 :speech_balloon: Feedback items and learnings from today:
