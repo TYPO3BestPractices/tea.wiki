@@ -38,6 +38,7 @@
 ## :construction_worker: Attendees (planned)
 
 - Anna (facilitator)
+- Eike
 - Felix?
 - Heiko?
 - Karsten
