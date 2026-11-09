@@ -42,7 +42,7 @@
 - Felix?
 - Heiko?
 - Karsten
-- Marcel?
+- ~~Marcel~~
 - Oli
 
 ## :video_camera: Kick-off call at 11:00 (Berlin time)
