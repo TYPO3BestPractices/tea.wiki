@@ -5,10 +5,10 @@
 - Date:
   - first Monday of each month
   - next:
-    - **2026-12-07**
-    - 2027-01-04
+    - **2027-01-04**
     - 2027-02-01
     - 2027-03-01
+    - 2027-04-05
 - Times: 11:00-17:00 (Berlin time)
 
 ## :telephone_receiver: Communication channels
@@ -37,13 +37,13 @@
 
 ## :construction_worker: Attendees (planned)
 
-- Anna
-- Eike
-- ~~Felix~~
-- ~~Heiko~~
-- Karsten
-- ~~Marcel~~
-- Oli (facilitator)
+- Anna (facilitator)
+- ~~Eike~~ (possibly)
+- Felix?
+- Heiko?
+- ~~Karsten~~ (possibly)
+- Marcel?
+- Oli 
 
 ## :video_camera: Kick-off call at 11:00 (Berlin time)
 
@@ -69,7 +69,6 @@ We do the kick-off call as a Slack huddle in the [Team Channel on typo3.slack.co
 - :clipboard: organizational stuff
   - :clock1: times: 11:00-17:00, closing call at **16:40**
     - Do we need to change today's times?
-    - Yes, we'll have the closing call at **15:00** and then continue with a smaller group until 17:00.
   - :keyboard: Post on the team channel if you have a question or need help.
   - :eyes: working with reviews
     - Everybody is allowed to do reviews.
@@ -87,7 +86,7 @@ We do the kick-off call as a Slack huddle in the [Team Channel on typo3.slack.co
   - :wrench: technical goals
     - [ ] [More CI love](https://github.com/TYPO3BestPractices/tea/issues?q=is%3Aissue%20state%3Aopen%20label%3Aci%20milestone%3A"5.1.0%3A+New+features")
     - [ ] [`runTest.sh` work](https://github.com/TYPO3BestPractices/tea/issues?q=is%3Aissue%20state%3Aopen%20label%3ArunTests.sh%20milestone%3A"5.1.0%3A+New+features")
-    - [ ] [add more tests](https://github.com/TYPO3BestPractices/tea/issues?q=is%3Aissue%20state%3Aopen%20label%3Amore-tests%20milestone%3A"5.1.0%3A+New+features")
+    - [ ] [add more tests and demo features](https://github.com/TYPO3BestPractices/tea/issues?q=is%3Aissue%20state%3Aopen%20label%3Amore-tests%20milestone%3A"5.1.0%3A+New+features")
     - [ ] [improve the documentation](https://github.com/TYPO3BestPractices/tea/issues?q=is%3Aissue%20state%3Aopen%20label%3Adocumentation%20milestone%3A"5.1.0%3A+New+features")
 - :guide_dog: short tour of the workflow on GitHub
   - the board and the different columns
