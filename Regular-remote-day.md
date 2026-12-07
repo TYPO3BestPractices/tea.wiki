@@ -130,7 +130,11 @@ We do the kick-off call as a Slack huddle in the [Team Channel on typo3.slack.co
 - :calendar: Planning: next sprint
   - date: 2027-01-04
   - Who will be there?
-  - Who will prepare the Board and the wiki page?
+    - Anna
+    - ~~Eike~~ (possibly)
+    - ~~Karsten~~ (possibly)
+    - Oli
+  - Who will prepare the Board and the wiki page? Oli
   - Who will be the facilitator? Anna
 - :heart: Checkout round: How am I feeling?
 
