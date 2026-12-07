@@ -127,14 +127,16 @@ We do the kick-off call as a Slack huddle in the [Team Channel on typo3.slack.co
   - Which overall goals did I reach today?
   - Which suggestions and wishes do I have for the next sprints?
 - :calendar: Planning: next sprint
-  - date: 2027-01-04
+  - date: 2027-02-01
   - Who will be there?
-    - Anna
-    - ~~Eike~~ (possibly)
-    - ~~Karsten~~ (possibly)
-    - Oli
-  - Who will prepare the Board and the wiki page? Oli
-  - Who will be the facilitator? Anna
+    - Anna?
+    - Eike?
+    - Heiko?
+    - Karsten?
+    - Marcel?
+    - Oli?
+  - Who will prepare the Board and the wiki page?
+  - Who will be the facilitator?
 - :heart: Checkout round: How am I feeling?
 
 :speech_balloon: Feedback items and learnings from today:
