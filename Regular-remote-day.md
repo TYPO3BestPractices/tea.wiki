@@ -39,8 +39,8 @@
 
 - Anna
 - Eike
-- Felix?
-- Heiko?
+- ~~Felix~~
+- ~~Heiko~~
 - Karsten
 - ~~Marcel~~
 - Oli (facilitator)
