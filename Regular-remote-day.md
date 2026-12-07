@@ -37,13 +37,13 @@
 
 ## :construction_worker: Attendees (planned)
 
-- Anna (facilitator)
+- Anna
 - Eike
 - Felix?
 - Heiko?
 - Karsten
 - ~~Marcel~~
-- Oli
+- Oli (facilitator)
 
 ## :video_camera: Kick-off call at 11:00 (Berlin time)
 
@@ -129,7 +129,7 @@ We do the kick-off call as a Slack huddle in the [Team Channel on typo3.slack.co
   - date: 2027-01-04
   - Who will be there?
   - Who will prepare the Board and the wiki page?
-  - Who will be the facilitator?
+  - Who will be the facilitator? Anna
 - :heart: Checkout round: How am I feeling?
 
 :speech_balloon: Feedback items and learnings from today:
