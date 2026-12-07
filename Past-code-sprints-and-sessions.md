@@ -2,10 +2,17 @@
 
 Everything is in a reverse chronological order.
 
+## 2027
+
+### Code sprints
+
+### Sessions
+
 ## 2026
 
 ### Code sprints
 
+- 2026-12-07 remove
 - 2026-11-02 remote
 - 2026-10-05 remote
 - 2026-09-07 remote
