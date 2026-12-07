@@ -69,6 +69,7 @@ We do the kick-off call as a Slack huddle in the [Team Channel on typo3.slack.co
 - :clipboard: organizational stuff
   - :clock1: times: 11:00-17:00, closing call at **16:40**
     - Do we need to change today's times?
+    - Yes, we'll have the closing call at **15:00** and then continue with a smaller group until 17:00.
   - :keyboard: Post on the team channel if you have a question or need help.
   - :eyes: working with reviews
     - Everybody is allowed to do reviews.
