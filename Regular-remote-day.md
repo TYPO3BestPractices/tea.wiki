@@ -109,12 +109,13 @@ We do the kick-off call as a Slack huddle in the [Team Channel on typo3.slack.co
     3. After the review, add :white_check_mark: to the Slack message and remove the :eyes:.
     4. Then either merge the PR, or let it auto-move back to the "In Progress" column.
 - :clipboard: Planning round: Who start with which task(s) today?
-  - Anna
+  - Anna:
+  - Eike: align the `runTests.sh` with the Core, then `Services.php` and then widgets
   - Felix:
   - Heiko:
-  - Karsten:
+  - Karsten: TYPO3 security releases
   - Marcel:
-  - Oli:
+  - Oli: Fix the automerge action
 - :heart_eyes: Short round: What do I need that the sprint will be awesome for me?
 - :newspaper: Planning: Who would be willing to write a (short) report for [news.typo3.com](https://news.typo3.com/)?
 - :camera_flash: Create photo (screenshot of huddle) from all participants. Participants can leave the huddle or turn off camera if they prefer not to be on the photo as real human but with their avatar or not at all).
