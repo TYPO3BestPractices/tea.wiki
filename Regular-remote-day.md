@@ -40,7 +40,7 @@
 - Anna (facilitator)
 - ~~Eike~~ (possibly)
 - Felix?
-- Heiko?
+- ~~Heiko~~ (no)
 - ~~Karsten~~ (possibly)
 - Marcel?
 - Oli 
